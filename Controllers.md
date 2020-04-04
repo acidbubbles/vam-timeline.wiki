@@ -1,5 +1,9 @@
 ![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/controllers.png)
 
+## Playback Controls
+
+See [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
+
 ## Controller filtering
 
 To allow moving between the frames of a specific controller instead of stopping at every frame of every controller, you canuse the `Filter Target` drop down. This will also make the `Change Curve`, `Cut`, `Copy` and `Paste` features only affect a single frame of a single controller, instead of all affected controller of that frame. Note that this will still allow you to move and create frames for other controllers.

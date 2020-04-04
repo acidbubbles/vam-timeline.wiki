@@ -2,14 +2,16 @@
 
 [Getting Started](https://github.com/acidbubbles/vam-timeline/wiki/Getting-Started)
 
+[References / Videos](https://github.com/acidbubbles/vam-timeline/wiki/References)
+
 Concepts
 
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations)
 - [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
 - [Morphs](https://github.com/acidbubbles/vam-timeline/wiki/Morphs)
-- [Sync Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Sync-Atoms)
+- [Multiple Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-Atoms)
 - [Triggers](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
-- [Controller](https://github.com/acidbubbles/vam-timeline/wiki/Controller)
+- [Floating UI](https://github.com/acidbubbles/vam-timeline/wiki/Floating-UI)
 - [Shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
 
 Screens / Tabs
@@ -21,7 +23,5 @@ Screens / Tabs
 - [Bulk Operations](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-Operations)
 - [Advanced](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)
 - [Locked (Performance)](https://github.com/acidbubbles/vam-timeline/wiki/Locked-(Performance))
-
-[References / Videos](https://github.com/acidbubbles/vam-timeline/wiki/References)
 
 [Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)

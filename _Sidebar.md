@@ -17,7 +17,7 @@ Concepts
 Screens / Tabs
 
 - [Animation Settings](https://github.com/acidbubbles/vam-timeline/wiki/Animation-Settings)
-- [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add---Remove-Targets)
+- [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets)
 - [Controllers](https://github.com/acidbubbles/vam-timeline/wiki/Controllers)
 - [Params](https://github.com/acidbubbles/vam-timeline/wiki/Params)
 - [Bulk Operations](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-Operations)

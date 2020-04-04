@@ -4,14 +4,17 @@
 
 See [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
 
-## Controller filtering
+## Change Curve
 
-To allow moving between the frames of a specific controller instead of stopping at every frame of every controller, you canuse the `Filter Target` drop down. This will also make the `Change Curve`, `Cut`, `Copy` and `Paste` features only affect a single frame of a single controller, instead of all affected controller of that frame. Note that this will still allow you to move and create frames for other controllers.
+Changes the incoming and outgoing tangent of the current keyframe. This simply means: how will the curve look like coming in and out of the keyframe.
 
-## Curve options
+- `Leave As-Is`: Keeps the tangents. This could be useful when importing an animation in Timeline, but you won't usually use this.
+- `Flat`: The controller will usually slow down, stop and start in the new direction smoothly.
+- `Linear`: The controller will stop and start abruptly. Useful for hitting hard objects, like feet on the floor.
+- `Smooth`: The controller will pass through the keyframe as smoothly as possible. This is the default, and the most typical transition. Note that your curve can overshoot in some cases between keyframes.
+- `Bounce`: A linear transition, but that attempts to leave as fast as the animation entered. The faster the curve comes in, the faster it will go out.
+- `Linear -> Flat`: Enters linearly, and continues with flat. An example would be a hand that touches something and then slides.
+- `Flat -> Linear`: Slows down before stopping, and continues linearly.
+- `Copy Previous`: Will copy whatever comes before it. This is the default for the last frame of a non-looping animation, so when you create keyframes, the last frame will not behave like a looping animation.
 
-You can choose what kind of tangent to apply on keyframes. This will change what the curve looks like. A flat curve will slow down to zero, and re-accelerate. A smooth curve will try to keep momentum between keyframes, and a linear curve will move in a straight line. The bounce curve accelerates, and bounces back at the same speed.
-
-Keep in mind that the first and last frames will always be smooth to ensure correct looping. You cannot change this option.
-
-By default, new keyframes will automatically select a smooth curve, but deleting a keyframe will not reset that curve. This can result in weird movements; you can use the `Smooth` curve type on those frames to reset them, or use `Smooth All Frames` to reset every keyframe to a smooth version.
+Keep in mind that for looping animations, the first and last frames will always be smooth to ensure correct looping. You cannot change this option.

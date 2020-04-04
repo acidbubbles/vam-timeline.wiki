@@ -10,6 +10,7 @@ Concepts
 - [Sync Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Sync-Atoms)
 - [Triggers](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
 - [Controller](https://github.com/acidbubbles/vam-timeline/wiki/Controller)
+- [Shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
 
 Screens / Tabs
 

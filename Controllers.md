@@ -1,5 +1,7 @@
 ![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/controllers.png)
 
+To animate controllers, simply move the scrubber to the desired time, and move the controller in the desired position. Make sure you have enabled them in [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets).
+
 ## Playback Controls
 
 See [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
@@ -18,3 +20,19 @@ Changes the incoming and outgoing tangent of the current keyframe. This simply m
 - `Copy Previous`: Will copy whatever comes before it. This is the default for the last frame of a non-looping animation, so when you create keyframes, the last frame will not behave like a looping animation.
 
 Keep in mind that for looping animations, the first and last frames will always be smooth to ensure correct looping. You cannot change this option.
+
+Smooth All Frames is a shortcut to set all keyframes to Smooth.
+
+## Auto Keyframe All Controllers
+
+When enabled, creating a new keyframe will automatically keyframes all other controllers. This can be useful if you are working on a "series of poses".
+
+## Keyframe Display (Top-Right)
+
+This displays the list of keyframe times, which one is currently selected, and the controllers that are affected by it.
+
+For example, `Frames: 0 0.5 [1] 1.5 2` means there are 5 keyframes at a .5 second interval, and the keyframe at 1 second is selected.
+
+## Keyframed Controllers
+
+Every target controller will have a toggle box. If checked, it means there is a keyframe at this frame. Uncheck it to delete that keyframe, and check it to create a keyframe at that time, using the current controller position in the scene.

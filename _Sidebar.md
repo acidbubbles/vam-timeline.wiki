@@ -9,7 +9,7 @@ Concepts
 - [Morphs](https://github.com/acidbubbles/vam-timeline/wiki/Morphs)
 - [Sync Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Sync-Atoms)
 - [Triggers](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
-- [Controller](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
+- [Controller](https://github.com/acidbubbles/vam-timeline/wiki/Controller)
 
 Screens / Tabs
 

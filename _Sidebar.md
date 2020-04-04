@@ -4,7 +4,8 @@ Concepts
 
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations)
 - [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
-- [Animating Multiple Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Animating-Multiple-Atoms)
+- [Morphs](https://github.com/acidbubbles/vam-timeline/wiki/Morphs)
+- [Sync Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Sync-Atoms)
 
 Screens / Tabs
 

@@ -1,3 +1,5 @@
+![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/advanced.png)
+
 ## Sharing animations between atoms
 
 You can use the Export function to use the animation on another atom. The receiving atom must already have the timeline plugin, and be of the same type. This will overwrite all animations.

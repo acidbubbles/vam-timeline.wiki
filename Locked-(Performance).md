@@ -1,0 +1,1 @@
+![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/locked-performance.png)

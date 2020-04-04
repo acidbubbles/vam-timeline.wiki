@@ -42,15 +42,3 @@ Reverses every keyframe, so the end becomes the beginning and vice versa.
 ## Export Animation
 
 `Export to .json` allows creating a `.json` file that can be saved and re-loaded on another atom or scene. This can be used either for creating backup of animations, or re-using animations in other scenes. Only enabled controllers will be exported, so keep in mind that when you re-import this animation, already enabled controllers could give different results than expected.
-
-
-
-## Sharing animations between atoms
-
-You can use the Export function to use the animation on another atom. The receiving atom must already have the timeline plugin, and be of the same type. This will overwrite all animations.
-
-Note that unless you have animated the `control` controller, the receiving atom will keep it's position, and the animation will be relative to it.
-
-## Publishing without the plugin
-
-You can bake the animation into the scene. Note that if you already have recorded elements, baking will not make the original animation longer. Also, only controllers will be baked, morphs are not yet supported.

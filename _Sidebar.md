@@ -17,3 +17,5 @@ Screens / Tabs
 - [Bulk Operations](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-Operations)
 - [Advanced](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)
 - [Locked (Performance)](https://github.com/acidbubbles/vam-timeline/wiki/Locked--Performance-)
+
+[References / Videos](https://github.com/acidbubbles/vam-timeline/wiki/References)

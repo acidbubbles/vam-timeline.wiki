@@ -2,7 +2,7 @@
 - Concepts
   - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations)
   - [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
-  - [Animating Multiple Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Animating Multiple Atoms)
+  - [Animating Multiple Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Animating-Multiple-Atoms)
 - Screens / Tabs
   - [Animation Settings](https://github.com/acidbubbles/vam-timeline/wiki/Animation-Settings)
   - [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add---Remove-Targets)

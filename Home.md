@@ -1,0 +1,1 @@
+Timeline is a plugin for Virt-A-Mate that allows creating animations using Unity3D animation curves. While you don't get the fancy curve display, you can create pretty advanced animations anyway.

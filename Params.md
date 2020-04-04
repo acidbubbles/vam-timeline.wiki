@@ -1,5 +1,7 @@
 ![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/params.png)
 
+This screen can be used to animate "float params", such as morphs, light intensity, springs, mass, etc.
+
 ## Playback Controls
 
 See [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)

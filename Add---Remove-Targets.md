@@ -1,0 +1,1 @@
+To use events, you can use an AnimationPattern of the same length as the animation. When an Animation Pattern is linked, it will play, stop and scrub with the VamTimeline animation.

@@ -1,8 +1,8 @@
 Each Atom can have one or multiple animations. Each animation is completely independent.
 
-When you play an animation, if a 'Next Animation' is setup in the {AtomAnimationSettingsUI.ScreenName} screen, it will automatically switch to that animation after the configured time.
+When you play an animation, if a 'Next Animation' is setup in the [Animation Settings](https://github.com/acidbubbles/vam-timeline/wiki/Animation-Settings) screen, it will automatically switch to that animation after the configured time.
 
-When the animation is playing, switching animation will blend for the Blend Duration configured in {AtomAnimationSettingsUI.ScreenName}.
+When the animation is playing, switching animation will blend for the Blend Duration configured in [Animation Settings](https://github.com/acidbubbles/vam-timeline/wiki/Animation-Settings).
 
 When the animation is not playing, the plugin controls will update accordingly.
 

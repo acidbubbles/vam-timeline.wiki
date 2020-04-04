@@ -1,5 +1,7 @@
 ![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/bulk-operations.png)
 
+This screen can be used for making changes on multiple keyframes at once.
+
 ## Playback Controls
 
 See [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)

@@ -23,3 +23,5 @@ Screens / Tabs
 - [Locked (Performance)](https://github.com/acidbubbles/vam-timeline/wiki/Locked--Performance-)
 
 [References / Videos](https://github.com/acidbubbles/vam-timeline/wiki/References)
+
+[Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)

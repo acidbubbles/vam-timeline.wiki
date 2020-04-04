@@ -1,5 +1,7 @@
 [Home](https://github.com/acidbubbles/vam-timeline/wiki)
 
+[Getting Started](https://github.com/acidbubbles/vam-timeline/wiki/Getting-Started)
+
 Concepts
 
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations)
@@ -7,6 +9,7 @@ Concepts
 - [Morphs](https://github.com/acidbubbles/vam-timeline/wiki/Morphs)
 - [Sync Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Sync-Atoms)
 - [Triggers](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
+- [Controller](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
 
 Screens / Tabs
 

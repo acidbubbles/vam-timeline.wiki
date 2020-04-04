@@ -1,0 +1,1 @@
+I recommend [LFE's Keyboard Shortcuts plugin](https://github.com/lfe999/KeyboardShortcuts) to control keyframes.

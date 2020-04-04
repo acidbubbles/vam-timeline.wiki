@@ -6,6 +6,7 @@ Concepts
 - [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
 - [Morphs](https://github.com/acidbubbles/vam-timeline/wiki/Morphs)
 - [Sync Atoms](https://github.com/acidbubbles/vam-timeline/wiki/Sync-Atoms)
+- [Triggers](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
 
 Screens / Tabs
 

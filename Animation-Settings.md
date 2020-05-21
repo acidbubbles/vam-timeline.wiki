@@ -55,6 +55,10 @@ Plays the animation faster or slower. Applies to all animations. Stacks on the V
 
 Whether the animation should loop. When looping, the last keyframe becomes non-editable, since it will automatically be the same as the first frame.
 
+## Transition (Sync First/Last Frames)
+
+Sometimes you may want to create non looping animations to transition between two loops. This usually requires keeping the first frame synchronized with the last frame of the previous animation, and the last frame synchronized with the first frame of the next animation. When this option is enabled, these frames will always be synchronized automatically, so you only have to create the intermediate keyframes. 
+
 ## Ensure Quaternion Continuity
 
 Quaternions represent an "application of a rotation", not a "value of rotation", which is a good thing usually but can give surprising results when animating. Unity3D provides a [built-in solution](https://docs.unity3d.com/ScriptReference/AnimationClip.EnsureQuaternionContinuity.html) to avoid weird effect, which are well explained in this [forum post](https://forum.unity.com/threads/problem-with-rotation-artifacts-when-creating-animation-clip-procedurally.212198/).

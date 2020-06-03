@@ -18,7 +18,7 @@ Screens
 
 - [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit)
 - [Bulk](https://github.com/acidbubbles/vam-timeline/wiki/Bulk)
-- [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Locked-(Performance))
+- [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Lock)
 - [Edit Animation](https://github.com/acidbubbles/vam-timeline/wiki/Edit-Animation)
 - [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets)
 - [Advanced](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)

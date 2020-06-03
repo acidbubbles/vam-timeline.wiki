@@ -32,6 +32,6 @@ Screens - More
 - [Add a new animation](https://github.com/acidbubbles/vam-timeline/wiki/Add-Animation)
 - [Reorder and delete animations](https://github.com/acidbubbles/vam-timeline/wiki/Manage-Animations)
 - [Advanced keyframe tools](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)
-- [Options](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)
+- [Options](https://github.com/acidbubbles/vam-timeline/wiki/Options)
 
 [Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)

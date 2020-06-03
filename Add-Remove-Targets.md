@@ -1,4 +1,4 @@
-![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/add-remove-targets.png)
+![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-targets.png)
 
 This is where you will decide what should be controlled by the animation or not.
 

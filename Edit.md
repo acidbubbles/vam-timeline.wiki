@@ -27,11 +27,9 @@ Smooth All Frames is a shortcut to set all keyframes to Smooth.
 
 When enabled, creating a new keyframe will automatically keyframes all other controllers. This can be useful if you are working on a "series of poses".
 
-## Keyframe Display (Top-Right)
+## Curves
 
-This displays the list of keyframe times, which one is currently selected, and the controllers that are affected by it.
-
-For example, `Frames: 0 0.5 [1] 1.5 2` means there are 5 keyframes at a .5 second interval, and the keyframe at 1 second is selected.
+This shows what the curves look like for the selected targets. This can help visualize what the animation will look like between keyframes.
 
 ## Keyframed Controllers
 

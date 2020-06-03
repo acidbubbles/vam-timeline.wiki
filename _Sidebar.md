@@ -17,7 +17,7 @@ Concepts
 Screens
 
 - [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit)
-- [Bulk Operations](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-Operations)
+- [Bulk](https://github.com/acidbubbles/vam-timeline/wiki/Bulk)
 - [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Locked-(Performance))
 - [Edit Animation](https://github.com/acidbubbles/vam-timeline/wiki/Edit-Animation)
 - [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets)

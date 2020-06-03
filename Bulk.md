@@ -1,4 +1,4 @@
-![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/bulk-operations.png)
+![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-bulk.png)
 
 This screen can be used for making changes on multiple keyframes at once.
 

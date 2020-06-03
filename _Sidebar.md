@@ -14,14 +14,13 @@ Concepts
 - [Floating UI](https://github.com/acidbubbles/vam-timeline/wiki/Floating-UI)
 - [Shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
 
-Screens / Tabs
+Screens
 
+- [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit)
+- [Bulk Operations](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-Operations)
+- [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Locked-(Performance))
 - [Edit Animation](https://github.com/acidbubbles/vam-timeline/wiki/Edit-Animation)
 - [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets)
-- [Controllers](https://github.com/acidbubbles/vam-timeline/wiki/Controllers)
-- [Params](https://github.com/acidbubbles/vam-timeline/wiki/Params)
-- [Bulk Operations](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-Operations)
 - [Advanced](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)
-- [Locked (Performance)](https://github.com/acidbubbles/vam-timeline/wiki/Locked-(Performance))
 
 [Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)

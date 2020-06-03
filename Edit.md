@@ -36,3 +36,9 @@ For example, `Frames: 0 0.5 [1] 1.5 2` means there are 5 keyframes at a .5 secon
 ## Keyframed Controllers
 
 Every target controller will have a toggle box. If checked, it means there is a keyframe at this frame. Uncheck it to delete that keyframe, and check it to create a keyframe at that time, using the current controller position in the scene.
+
+## Keyframed Params
+
+Every target param will have a toggle box. If checked, it means there is a keyframe at this frame. Uncheck it to delete that keyframe, and check it to create a keyframe at that time, using the current controller position in the scene.
+
+They will also have a slider. This behaves like controllers; if you move them, a keyframe will be created at that time.

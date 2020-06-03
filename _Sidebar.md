@@ -18,9 +18,20 @@ Screens
 
 - [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit)
 - [Bulk](https://github.com/acidbubbles/vam-timeline/wiki/Bulk)
+- [More...](https://github.com/acidbubbles/vam-timeline/wiki/More)
 - [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Lock)
-- [Edit Animation](https://github.com/acidbubbles/vam-timeline/wiki/Edit-Animation)
+
+Screens - Edit
+
 - [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets)
-- [Advanced](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)
+
+Screens - More
+
+- [Edit animation settings](https://github.com/acidbubbles/vam-timeline/wiki/Edit-Animation)
+- [Sequence animations](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-Animations)
+- [Add a new animation](https://github.com/acidbubbles/vam-timeline/wiki/Add-Animation)
+- [Reorder and delete animations](https://github.com/acidbubbles/vam-timeline/wiki/Manage-Animations)
+- [Advanced keyframe tools](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)
+- [Options](https://github.com/acidbubbles/vam-timeline/wiki/Advanced)
 
 [Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)

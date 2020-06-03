@@ -1,4 +1,4 @@
-![Sequence Screen](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-sequence-animations.png)
+![Sequence Screen](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-sequencing.png)
 
 This configures how animations change from one to the other.
 

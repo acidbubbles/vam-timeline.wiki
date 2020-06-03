@@ -6,18 +6,6 @@ This configures the animation.
 
 See [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
 
-## Snap
-
-This controls how the scrubber snaps. If you want the scrubber to snap to every second, you set Snap to `1.000`.
-
-## Create Animation From Current Frame
-
-This will create a new animation where the first keyframe will use the current controller positions (regardless of the current animation keyframes). All other settings will be carried over.
-
-## Create Copy Of Current Animation
-
-Copies every keyframes and settings of the current animation to a new one.
-
 ## Animation Name
 
 You can rename the current animation by changing the content of this textbox (`Anim 1` in the screenshot)
@@ -39,25 +27,9 @@ This allows resizing the current animation:
 
 Based on the `Change Length Mode` option, change the animation length in seconds.
 
-## Next Animation
-
-After the current animation is complete, which animation to play next.
-
-## Next Blend After Seconds
-
-After how much time should the `Next Animation` play. For looping animations this can be any value, for non-looping animations this cannot be changed and will automatically be the animation length minus the blend duration.
-
-## Speed
-
-Plays the animation faster or slower. Applies to all animations. Stacks on the Virt-A-Mate `Time Scale`.
-
 ## Loop
 
 Whether the animation should loop. When looping, the last keyframe becomes non-editable, since it will automatically be the same as the first frame.
-
-## Transition (Sync First/Last Frames)
-
-Sometimes you may want to create non looping animations to transition between two loops. This usually requires keeping the first frame synchronized with the last frame of the previous animation, and the last frame synchronized with the first frame of the next animation. When this option is enabled, these frames will always be synchronized automatically, so you only have to create the intermediate keyframes. 
 
 ## Ensure Quaternion Continuity
 

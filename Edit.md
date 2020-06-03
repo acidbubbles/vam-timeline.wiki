@@ -1,4 +1,4 @@
-![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/controllers.png)
+![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-edit.png)
 
 To animate controllers, simply move the scrubber to the desired time, and move the controller in the desired position. Make sure you have enabled them in [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets).
 

@@ -1,4 +1,4 @@
-![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/advanced.png)
+![Advanced Screen](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-advanced.png)
 
 ## Playback Controls
 
@@ -27,18 +27,6 @@ This imports a Virt-A-Mate recorded animation (e.g. motion capture) as a timelin
 - `Keyframe Reduction`: Inspired from the paper [Keyframe Reduction Techniques for Motion Capture Data by Onder et al.](https://www.researchgate.net/publication/4343370_Keyframe_Reduction_Techniques_for_Motion_Capture_Data), this tries to break down the largest delta between the curve and the actual position. This will result in only the most useful keyframes being created.
 - `N fps`: Simply creates a keyframe every N seconds, e.g. `10 fps` means a frame every 0.1 second.
 
-## Reorder Animation (Move Up)
-
-Changes the order of animations in the Animation drop down.
-
-## Delete Animation
-
-Deletes the current animation
-
 ## Reverse Animation
 
 Reverses every keyframe, so the end becomes the beginning and vice versa.
-
-## Export Animation
-
-`Export to .json` allows creating a `.json` file that can be saved and re-loaded on another atom or scene. This can be used either for creating backup of animations, or re-using animations in other scenes. Only enabled controllers will be exported, so keep in mind that when you re-import this animation, already enabled controllers could give different results than expected.

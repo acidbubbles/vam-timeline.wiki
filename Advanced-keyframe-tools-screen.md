@@ -1,4 +1,4 @@
-![Advanced Screen](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-advanced.png)
+![Advanced keyframe tools screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-advanced-keyframe-tools.png)
 
 ## Playback Controls
 

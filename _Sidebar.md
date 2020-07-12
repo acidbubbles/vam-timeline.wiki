@@ -6,14 +6,14 @@
 
 Concepts
 
-- [Layers and animations](https://github.com/acidbubbles/vam-timeline/wiki/Layers-and-animations)
 - [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
+- [Layers and animations](https://github.com/acidbubbles/vam-timeline/wiki/Layers-and-animations)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets)
 - [Multiple atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-atoms)
-- [Triggers](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
+- [External triggers](https://github.com/acidbubbles/vam-timeline/wiki/External-triggers)
 - [In-game UI](https://github.com/acidbubbles/vam-timeline/wiki/In-game-UI)
-- [Shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
 - [Parenting](https://github.com/acidbubbles/vam-timeline/wiki/Parenting)
+- [Shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
 
 Left panel
 

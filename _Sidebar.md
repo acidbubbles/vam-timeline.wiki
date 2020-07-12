@@ -13,15 +13,15 @@ Concepts
 - [Triggers](https://github.com/acidbubbles/vam-timeline/wiki/Triggers)
 - [In-game UI](https://github.com/acidbubbles/vam-timeline/wiki/In-game-UI)
 - [Shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
-- [Parenting](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
+- [Parenting](https://github.com/acidbubbles/vam-timeline/wiki/Parenting)
 
 Screens
 
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen)
 - [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen)
-- [More...](https://github.com/acidbubbles/vam-timeline/wiki/More)
-- [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Lock)
+- [More...](https://github.com/acidbubbles/vam-timeline/wiki/More-screen)
+- [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Lock-screen)
 
 Screens - Animations
 

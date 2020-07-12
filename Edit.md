@@ -39,6 +39,22 @@ Quaternions represent an "application of a rotation", not a "value of rotation",
 
 When loading the scene, if enabled, the animation will start playing immediately.
 
+## Next Animation
+
+After the current animation is complete, which animation to play next.
+
+## Next Blend After Seconds
+
+After how much time should the `Next Animation` play. For looping animations this can be any value, for non-looping animations this cannot be changed and will automatically be the animation length minus the blend duration.
+
+## Loop
+
+Whether the animation should loop. When looping, the last keyframe becomes non-editable, since it will automatically be the same as the first frame.
+
+## Transition (Sync First/Last Frames)
+
+Sometimes you may want to create non looping animations to transition between two loops. This usually requires keeping the first frame synchronized with the last frame of the previous animation, and the last frame synchronized with the first frame of the next animation. When this option is enabled, these frames will always be synchronized automatically, so you only have to create the intermediate keyframes. 
+
 ## Linked Animation Pattern
 
 The linked animation pattern will stop/play/scrub along with this animation. This can be used to trigger things like audio clips.

@@ -1,4 +1,4 @@
-![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-targets.png)
+![More screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets-add.png)
 
 This is where you will decide what should be controlled by the animation or not.
 

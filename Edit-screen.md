@@ -1,4 +1,4 @@
-![Editscreen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets.png)
+![Edit screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-edit.png)
 
 This configures the animation.
 

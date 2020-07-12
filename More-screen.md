@@ -1,4 +1,4 @@
-![More screen](![Targets screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets.png))
+![More screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-more.png)
 
 ## Speed
 

@@ -19,7 +19,7 @@ Screens
 
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen)
-- [Edit animation settings](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen)
+- [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen)
 - [More...](https://github.com/acidbubbles/vam-timeline/wiki/More)
 - [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Lock)
 

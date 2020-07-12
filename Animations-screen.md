@@ -1,0 +1,1 @@
+![Animations screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-animations.png)

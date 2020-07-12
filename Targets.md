@@ -1,4 +1,4 @@
-![Targets screen](https://acidbubbles.github.io/screenshots/timeline-targets.png)
+![Targets screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets.png)
 
 To animate controllers, simply move the scrubber to the desired time, and move the controller in the desired position. Make sure you have enabled them in [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets).
 

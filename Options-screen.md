@@ -1,4 +1,4 @@
-![Optios Screen](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-options.png)
+![Options screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-options.png)
 
 ## Playback Controls
 

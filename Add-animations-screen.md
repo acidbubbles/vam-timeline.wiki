@@ -1,4 +1,4 @@
-![Add Animation Screen](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-add-animation.png)
+![Add animations screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-animations-add.png)
 
 To add new animations to the sequence.
 

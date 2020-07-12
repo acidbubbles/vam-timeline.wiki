@@ -6,7 +6,6 @@
 
 Concepts
 
-- [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
 - [Layers and animations](https://github.com/acidbubbles/vam-timeline/wiki/Layers-and-animations)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets)
 - [Multiple atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-atoms)

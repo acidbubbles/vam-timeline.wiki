@@ -1,4 +1,4 @@
-![VamTimeline Controller Plugin](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-edit-animation.png)
+![Edit screen](https://raw.githubusercontent.com/acidbubbles/vam-timeline/master/screenshots/timeline-edit.png)
 
 This configures the animation.
 

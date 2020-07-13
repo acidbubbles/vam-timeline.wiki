@@ -22,3 +22,7 @@ Importing animations will never create more keyframes than this. This effectivel
 ## Import recorded animation (mocap)
 
 Starts the import process, which can take some time. Only selected targets will be imported. The animation length will also automatically be changed.
+
+## Reduce float params keyframes
+
+This is useful for plugins creating keyframes for float params, for example face animations imported from other software or from face capture software. It will simplify those animations in a similar way to mocap.

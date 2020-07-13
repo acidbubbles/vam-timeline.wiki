@@ -1,22 +1,30 @@
 ![Playback controls](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-animations.png)
 
-The playback controls are on every screen, though not all buttons are always displayed, depending on whether they can be used in the current screen.
-
-Note that if you have setup the [Floating UI](https://github.com/acidbubbles/vam-timeline/wiki/Floating-UI), all linked atoms will play, stop and scrub together, for the selected atom.
+The playback controls allows you to navigate and make edits to the animations.
 
 ## Scrubber
 
-Displays and controls the animation time. It will snap to the value defined in the [Animation Settings](https://github.com/acidbubbles/vam-timeline/wiki/Animation-Settings) screen, by default
+Displays and controls the animation time. It will snap to the value defined in the [options screen](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen). By default, `0.1s` increments.
 
-## Frame Nav
+## Frame Navigation
 
-Navigates between all frames or the frames of the selected animation target. The middle button snaps to the closest second.
+- <kbd>&lt; ƒ</kbd> Moves back one frame. When targets are selected in the dope sheet, it will only cycle frames within the selected targets.
+- <kbd>-1s</kbd> Moves back one second from the current time.
+- <kbd>-.1s</kbd> Moves back one tenth of a second from the current time.
+- <kbd>[|]</kbd> Snaps to the closest second.
+- <kbd>+.1s</kbd> Moves forward one tenth of a second from the current time.
+- <kbd>+1s</kbd> Moves forward one second from the current time.
+- <kbd>&gt; ƒ</kbd> Moves forward one frame. When targets are selected in the dope sheet, it will only cycle frames within the selected targets.
 
-## Play
+## ► Seq
 
-Starts the animation, or resumes it if paused.
+Starts the current animation and all "default" animations on other layers. If a next animation is configured, it will sequence after the configured time. Use to preview the final result.
 
-## Stop
+## ► Clip
+
+Starts the current animation, or resumes it if paused. Does not affect other layers, but will play on other atoms with matching animation names. If a next animation is configured, it will be ignored. Use to work on the current clip.
+
+## ■ Stop
 
 When playing, pauses the animation at the current time. When paused, resets the time to zero.
 

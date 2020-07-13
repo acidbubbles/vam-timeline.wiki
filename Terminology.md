@@ -1,0 +1,5 @@
+- **Animation**: A series of keyframes for a given list of targets. Also called a "clip".
+- **Curve**: Interpolated values between keyframes. This is what makes animations smooth with very few keyframes.
+- **Keyframe**: A value/position/rotation at a specific point in time. This also includes, for curves, the in/out tangent, which defines the shape of the curve.
+- **Layer**: A group of animations that share the same targets.
+- **Target**: Something that is animated, such as a controller, a storable float param, or a set of triggers.

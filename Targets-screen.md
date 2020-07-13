@@ -1,42 +1,21 @@
 ![Targets screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets.png)
 
-To animate controllers, simply move the scrubber to the desired time, and move the controller in the desired position. Make sure you have enabled them in [Add/Remove Targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-Remove-Targets).
+This is where you will spend most of your time in Timeline. This screen shows all targets, their values, and means to change them.
 
-## Playback Controls
+If the checkbox is checked, it means there is a keyframe at that time. If it's not, it means the value is interpolated. Check the checkbox to create a keyframe at the current time, with the current value. Uncheck it to delete the keyframe and revert to the interpolated value.
 
-See [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
+## Trigger targets
 
-## Change Curve
+You can create multiple trigger tracks. Each track will invoke the start, transition and end triggers based on that track's keyframe.
 
-Changes the incoming and outgoing tangent of the current keyframe. This simply means: how will the curve look like coming in and out of the keyframe.
+## Controller targets
 
-- `Leave As-Is`: Keeps the tangents. This could be useful when importing an animation in Timeline, but you won't usually use this.
-- `Flat`: The controller will usually slow down, stop and start in the new direction smoothly.
-- `Linear`: The controller will stop and start abruptly. Useful for hitting hard objects, like feet on the floor.
-- `Smooth`: The controller will pass through the keyframe as smoothly as possible. This is the default, and the most typical transition. Note that your curve can overshoot in some cases between keyframes.
-- `Bounce`: A linear transition, but that attempts to leave as fast as the animation entered. The faster the curve comes in, the faster it will go out.
-- `Linear -> Flat`: Enters linearly, and continues with flat. An example would be a hand that touches something and then slides.
-- `Flat -> Linear`: Slows down before stopping, and continues linearly.
-- `Copy Previous`: Will copy whatever comes before it. This is the default for the last frame of a non-looping animation, so when you create keyframes, the last frame will not behave like a looping animation.
+To animate controllers, simply move the scrubber to the desired time, and move the controller in the desired position. Make sure you have enabled them in [add/remove targets screen](https://github.com/acidbubbles/vam-timeline/wiki/Add-remove-targets-screen).
 
-Keep in mind that for looping animations, the first and last frames will always be smooth to ensure correct looping. You cannot change this option.
+Note that changing controllers position and rotation in the "Move" tab or by loading a pose will not be detected automatically. You can use the [advanced keyframe tools screen](https://github.com/acidbubbles/vam-timeline/wiki/Advanced-keyframe-tools-screen) to keyframe all targets at once, or simply uncheck and check the box.
 
-Smooth All Frames is a shortcut to set all keyframes to Smooth.
+By selecting the small arrow, you can open the controller properties directly.
 
-## Auto Keyframe All Controllers
+## Float param targets
 
-When enabled, creating a new keyframe will automatically keyframes all other controllers. This can be useful if you are working on a "series of poses".
-
-## Curves
-
-This shows what the curves look like for the selected targets. This can help visualize what the animation will look like between keyframes.
-
-## Keyframed Controllers
-
-Every target controller will have a toggle box. If checked, it means there is a keyframe at this frame. Uncheck it to delete that keyframe, and check it to create a keyframe at that time, using the current controller position in the scene.
-
-## Keyframed Params
-
-Every target param will have a toggle box. If checked, it means there is a keyframe at this frame. Uncheck it to delete that keyframe, and check it to create a keyframe at that time, using the current controller position in the scene.
-
-They will also have a slider. This behaves like controllers; if you move them, a keyframe will be created at that time.
+You can modify the slider directly to create a keyframe. You can select the small arrow to open advanced options, such as the ability to increase range or select the default value.

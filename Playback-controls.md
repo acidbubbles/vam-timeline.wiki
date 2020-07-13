@@ -6,7 +6,7 @@ The playback controls allows you to navigate and make edits to the animations.
 
 Displays and controls the animation time. It will snap to the value defined in the [options screen](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen). By default, `0.1s` increments.
 
-## Frame Navigation
+## Frame navigation
 
 - <kbd>&lt; ƒ</kbd> Moves back one frame. When targets are selected in the dope sheet, it will only cycle frames within the selected targets.
 - <kbd>-1s</kbd> Moves back one second from the current time.
@@ -28,8 +28,23 @@ Starts the current animation, or resumes it if paused. Does not affect other lay
 
 When playing, pauses the animation at the current time. When paused, resets the time to zero.
 
-## Dope Sheet
+## Dope sheet
 
-This shows you all animated targets, and for each, where are the keyframes. You can click on a target to filter it, or on a keyframe to jump to that time.
+This shows you all animated targets, and are their keyframes.
 
-Selected frames will affect `Previous Frame`, `Next Frame`, `Change Curve` (in [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit)), `Cut / Delete Frame`, `Copy Frame` and show the curves for those targets.
+You can click on a target name to select it, again to deselect it. Selected targets will affect many features of Timeline, such as frame navigation, mocap import, change curve, etc.
+
+You can also click on the target type header to select/deselect all targets within that group.
+
+You can also click on a keyframe to select that target and move the scrubber to that keyframe, effectively selecting a single keyframe. Use the <kbd>ctrl</kbd> key to select multiple keyframes at a specific time.
+
+## Actions
+
+- <kbd>Del</kbd>
+- <kbd>Cut</kbd>
+- <kbd>Copy</kbd>
+- <kbd>Paste</kbd>
+
+## Change curve
+
+## Curves viewer

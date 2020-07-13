@@ -12,7 +12,6 @@ Concepts
 - [Multiple atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-atoms)
 - [External triggers](https://github.com/acidbubbles/vam-timeline/wiki/External-triggers)
 - [In-game UI](https://github.com/acidbubbles/vam-timeline/wiki/In-game-UI)
-- [Parenting](https://github.com/acidbubbles/vam-timeline/wiki/Parenting)
 - [Shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
 
 Left panel

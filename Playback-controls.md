@@ -1,6 +1,17 @@
 ![Playback controls](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-animations.png)
 
-The playback controls allows you to navigate and make edits to the animations.
+The playback controls allows you to navigate and make edits to the animations. On the top you will find the tabs, and on the left, the playback controls themselves. On the right is the "screen", which can be accessed using the tabs as well as buttons in italic.
+
+## Tabs
+
+Tabs are the main way to navigate screens. They will update the right side of the panel.
+
+- [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen) lets you see and manage all animations and layers
+- [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen) lets you see all targets and make modifications to them
+- [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen) lets you configure animation name, sequencing, looping and other options
+- [More...](https://github.com/acidbubbles/vam-timeline/wiki/More-screen) allows importing and exporting animations, and offers more advanced features such as bulk edit and mocap.
+
+When Virt-A-Mate is in play mode, Timeline will be [locked](https://github.com/acidbubbles/vam-timeline/wiki/Lock-screen).
 
 ## Scrubber
 
@@ -40,11 +51,26 @@ You can also click on a keyframe to select that target and move the scrubber to 
 
 ## Actions
 
-- <kbd>Del</kbd>
-- <kbd>Cut</kbd>
-- <kbd>Copy</kbd>
-- <kbd>Paste</kbd>
+- <kbd>Del</kbd> deletes all keyframes at the current time for the selected targets.
+- <kbd>Cut</kbd> copies and deletes all keyframes at the current time for the selected targets.
+- <kbd>Copy</kbd> copies all keyframes at the current time for the selected targets. Targets without keyframes will not be copied.
+- <kbd>Paste</kbd> will overwrite or create copied keyframes at the current time. This works on any animation of the same layer.
 
 ## Change curve
 
+This will change the curve type at the current time for all keyframes of selected targets.
+
+- `Leave As-Is`: Will not change the in and out tangent. Useful when the animation was created outside of Timeline.
+- `Flat`: Default curve type for float params. Animation will slow down to zero, and re-accelerate again. This will never overshoot.
+- `Flat (Long)`: Same as `Flat` but with a longer flat time.
+- `Linear`: Abrupt stop and start. Useful for when an object hits something without bouncing.
+- `Smooth`: Default curve type for controllers. Attempts to keep the curve speed smooth through the keyframe. May overshoot.
+- `Constant`: Change value at the keyframe time without interpolation. Useful for eye movements or "teleportation".
+- `Bounce`: Accelerates towards the keyframe, and immediately change direction with the same force. Simulates a bouncing effect.
+- `Linear -> Flat`: Linear curve followed by a flat curve. Useful for feet leaving the ground.
+- `Flat -> Linear`: Flat curve followed by linear curve.
+- `Copy Previous Keyframe`: Default for the last frame of non-looping controller targets. This is a special curve type that will always copy the same values as the previous keyframe. This is useful as you create a non-looping animation from scratch, as this avoids your last frame "going back" to the first frame. This curve type will clear as soon as you change that controller's position or rotation.
+
 ## Curves viewer
+
+This is helpful to see what the result curve looks like. Right now, this is only a viewer and no modifications can be done in that component.

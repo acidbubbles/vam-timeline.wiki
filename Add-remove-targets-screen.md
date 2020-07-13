@@ -2,18 +2,18 @@
 
 This is where you will decide what should be controlled by the animation or not.
 
-## Playback Controls
+## Add triggers track
 
-See [Playback](https://github.com/acidbubbles/vam-timeline/wiki/Playback)
+Adds a new triggers track. The only reason you need more than one is if you want to call "end triggers" or use transition triggers in the middle of an animation.
 
-## Animate Controller
+## Animate controller
 
-Select a controller to animate, and select `Add Controller`. The controller position and rotation will be enabled, and the first keyframe will be created with it's current position and rotation. It must not be parented. Once enabled, you can animate them in the [Controllers](https://github.com/acidbubbles/vam-timeline/wiki/Controllers) screen.
+Select a controller to animate, and select `Add Controller`. If the controller is off, the controller's position and rotation will be enabled, and the first keyframe will be created with it's current position and rotation.
 
-## Animate Storable
+## Animate storable / param
 
-You can animate any float param. For morphs, you must enable the `Animatable` toggle in the top-right corner of the morphs you want to animate. Once enabled, you can animate them in the [Params](https://github.com/acidbubbles/vam-timeline/wiki/Params) screen.
+You can animate any float param. For morphs, you must enable the `Animatable` toggle in the top-right corner of the morphs you want to animate. Once enabled, you can animate them in the [targets screen](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen).
 
-## Enabled Targets List
+## Remove
 
-To delete a target animation and all its keyframe, toggle one of the checkboxes.
+To delete a target animation and all its keyframe, select the controller and select Remove. Note that this will remove it from all animations within the current layer.

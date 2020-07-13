@@ -6,6 +6,7 @@
 
 Concepts
 
+- [Terminology](https://github.com/acidbubbles/vam-timeline/wiki/Terminology)
 - [Layers and animations](https://github.com/acidbubbles/vam-timeline/wiki/Layers-and-animations)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets)
 - [Multiple atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-atoms)

@@ -1,2 +1,1 @@
 - Some morphs conflict with each other. For example, the `Right Hand Grasp` controls the thumb, so the `Right Thumb Grasp` morphs will be ignored when the former is animated.
-- You cannot animate controllers that were parented to something.

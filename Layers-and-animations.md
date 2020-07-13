@@ -1,12 +1,14 @@
-Each Atom can have one or multiple animations. Each animation is completely independent.
+Each atom has a list of animations, which can be of any length, contain any animated targets (such as the position of a hand, a smile morph, the strength of a light, etc.).
 
-When you play an animation, if a 'Next Animation' is setup in the [Animation Settings](https://github.com/acidbubbles/vam-timeline/wiki/Animation-Settings) screen, it will automatically switch to that animation after the configured time.
+Layers are simply a group of animations that share the same targets. Animations in the same layer can blend from one to another, but only one animation within a layer can be playing at any given time.
 
-You can also create animation groups for randomization by naming them with a prefix, like `Idle/1` for example. You'll then be able to randomize animations within that group. 
+Example of layers and animations:
 
-When the animation is playing, switching animation will blend for the Blend Duration configured in [Animation Settings](https://github.com/acidbubbles/vam-timeline/wiki/Animation-Settings).
+- A breathing layer containing a "slow breathing" and "rapid breathing" animation, which control chest rotation, sternum size and open mouth.
+- A main layer could contain sequenced animations such as dancing, walking, etc. There is usually a "main layer", and often this will be the only layer.
 
-When the animation is not playing, the plugin controls will update accordingly.
+When you play an animation, if a 'Next Animation' is setup in the [edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen), it will automatically switch to that animation after the configured time.
 
-Note that each animation specify it's own controllers and targets. When changing to an animation that doesn't animate a controller, it will stay at it's current position.
+You can also create animation groups for randomization by naming them with a prefix, like `Idle/1` for example. You'll then be able to randomize animations within that group by choosing `Idle/*` in the Next Animation field.
 
+When the animation is playing, switching animations will blend. The Blend Duration configured in the [Edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen) will define for how long will the blending last.

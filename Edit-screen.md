@@ -6,11 +6,11 @@ This configures the animation.
 
 ## Speed (Global)
 
-The speed of all animations. This is cumulative with local speed.
+The speed of all animations. This is cumulative with local speed and Virt-A-Mate's time scale.
 
 ## Speed (Local)
 
-The speed of the current animation.
+The speed of the current animation. This is cumulative with global speed and Virt-A-Mate's time scale.
 
 ## Weight
 

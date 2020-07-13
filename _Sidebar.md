@@ -38,6 +38,7 @@ Tabs - Targets
 Tabs - More
 
 - [Bulk](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-screen)
+- [Mocap](https://github.com/acidbubbles/vam-timeline/wiki/Mocap-screen)
 - [Advanced keyframe tools](https://github.com/acidbubbles/vam-timeline/wiki/Advanced-keyframe-tools-screen)
 - [Options](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen)
 

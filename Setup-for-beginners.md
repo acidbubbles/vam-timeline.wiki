@@ -1,0 +1,15 @@
+Download the `.var` file from the [Virt-A-Mate Hub](https://hub.virtamate.com/resources/timeline.94/), or for early access to releases, from [Patreon](https://www.patreon.com/acidbubbles). Put the downloaded file under `(Virt-A-Mate Install Folder)\AddonPackages`.
+
+In Virt-A-Mate:
+
+1. Enter `Edit` mode in the main Virt-A-Mate menu
+2. Add a Person atom (any atom type can be animated)
+3. Select any controller (the green boxes) on the person
+4. Click 'Select Root' at the top-left of the panel (unless you selected the root control)
+5. Select the 'Plugins' tab
+6. Click 'Add plugin'
+7. Click 'Select file'
+8. On the left bar, find `Acidbubbles.Timeline`, and click on it. On the right, select `VamTimeline.AtomPlugin.cslist`.
+9. Click 'Open custom UI'
+
+You're in!

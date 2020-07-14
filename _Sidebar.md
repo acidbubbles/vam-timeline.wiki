@@ -1,8 +1,10 @@
 [Home](https://github.com/acidbubbles/vam-timeline/wiki)
 
-[Getting Started](https://github.com/acidbubbles/vam-timeline/wiki/Getting-started)
+[Setup for beginners](https://github.com/acidbubbles/vam-timeline/wiki/Setup-for-beginners)
 
-[References / Videos](https://github.com/acidbubbles/vam-timeline/wiki/References)
+[Getting started](https://github.com/acidbubbles/vam-timeline/wiki/Getting-started)
+
+[References & videos](https://github.com/acidbubbles/vam-timeline/wiki/References)
 
 Concepts
 

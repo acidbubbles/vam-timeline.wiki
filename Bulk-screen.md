@@ -10,7 +10,7 @@ You can also move the scrubber or use the next/previous frame buttons and click 
 
 The display will show your selection, and which keyframes are selected. The start and end times are inclusive.
 
-## Cut, delete, copy and paste frame(s)
+## Delete, Cut, copy and paste frame(s)
 
 Same as the options in the playback controls, but apply on the selected range.
 

@@ -39,6 +39,7 @@ Tabs - Targets
 
 Tabs - More
 
+- [Import/export](https://github.com/acidbubbles/vam-timeline/wiki/Import-export-screen)
 - [Bulk](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-screen)
 - [Mocap](https://github.com/acidbubbles/vam-timeline/wiki/Mocap-screen)
 - [Advanced keyframe tools](https://github.com/acidbubbles/vam-timeline/wiki/Advanced-keyframe-tools-screen)

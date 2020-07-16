@@ -1,4 +1,4 @@
-    The wiki is for Timeline 3.0. To get access to it early, register to my [Patreon](https://www.patreon.com/acidbubbles) or wait until July 24th!
+> The wiki is for Timeline 3.0. To get access to it early, register to my [Patreon](https://www.patreon.com/acidbubbles) or wait until July 24th!
 
 Timeline is an advanced plugin for Virt-A-Mate that allows creating animations using curves and keyframes. While it strives to stay simple and easy to use and understand, it's quite powerful and if you never used keyframe animation software before (such as Source FilmMaker or Blender) it can be a little bit daunting. But don't worry, it's not that complicated, and once you master this, you can create pretty nice things!
 

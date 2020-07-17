@@ -16,6 +16,10 @@ Check out the [video tutorials on YouTube](https://www.youtube.com/playlist?list
 
 [![Part 4: Triggers](https://img.youtube.com/vi/aFM03CYkLxw/0.jpg)](https://www.youtube.com/watch?v=aFM03CYkLxw)
 
+### Part 5: Mocap
+
+[![Part 5: Mocap](https://img.youtube.com/vi/7x-lPABbWjc/0.jpg)](https://www.youtube.com/watch?v=7x-lPABbWjc)
+
 ## Older versions of Timeline
 
 ### VamTimeline Video Walkthrough by AcidBubbles

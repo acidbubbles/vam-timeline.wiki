@@ -19,3 +19,7 @@ Check out the [video tutorials on YouTube](https://www.youtube.com/playlist?list
 ### Part 5: Mocap
 
 [![Part 5: Mocap](https://img.youtube.com/vi/7x-lPABbWjc/0.jpg)](https://www.youtube.com/watch?v=7x-lPABbWjc)
+
+### Part 6: Morphs & float params mocap
+
+[![Part 6: Morphs & float params mocap](https://img.youtube.com/vi/nhmxllOyWII/0.jpg)](https://www.youtube.com/watch?v=nhmxllOyWII)

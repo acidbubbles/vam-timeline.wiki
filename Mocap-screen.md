@@ -26,3 +26,13 @@ Starts the import process, which can take some time. Only selected targets will 
 ## Reduce float params keyframes
 
 This is useful for plugins creating keyframes for float params, for example face animations imported from other software or from face capture software. It will simplify those animations in a similar way to mocap.
+
+## Mocap controllers now
+
+This is a great way to do mocap directly in timeline, in sync with your animation. For example, you could animate each hand separately while the rest of the animation is playing.
+
+When pressing this button, every selected controller will automatically be marked for record, and Virt-A-Mate will wait for you to press spacebar or select. Once you do, the animation will start playing and mocap will start recording, and automatically end when the current animation has completed. Your mocap will automatically be simplified using the current import settings.
+
+## Record float params now
+
+You can animate any morphs or float params while the animation is playing. When pressing this button, the targets screen will show. When you are ready, press spacebar or select, and move the float params sliders as needed. When the animation completes, you will be brought back to the mocap screen, and keyframes will be simplified automatically.

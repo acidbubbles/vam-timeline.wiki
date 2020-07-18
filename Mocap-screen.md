@@ -33,6 +33,12 @@ This is a great way to do mocap directly in timeline, in sync with your animatio
 
 When pressing this button, every selected controller will automatically be marked for record, and Virt-A-Mate will wait for you to press spacebar or select. Once you do, the animation will start playing and mocap will start recording, and automatically end when the current animation has completed. Your mocap will automatically be simplified using the current import settings.
 
+You can re-import as often as you want with different settings. When you're happy, you can clear the atom's mocap.
+
 ## Record float params now
 
 You can animate any morphs or float params while the animation is playing. When pressing this button, the targets screen will show. When you are ready, press spacebar or select, and move the float params sliders as needed. When the animation completes, you will be brought back to the mocap screen, and keyframes will be simplified automatically.
+
+## Clear atom's mocap
+
+This will clear all motion capture for the current atom, including controllers that were not imported in Timeline.

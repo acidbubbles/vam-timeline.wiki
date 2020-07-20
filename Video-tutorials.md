@@ -1,6 +1,6 @@
 Check out the [video tutorials on YouTube](https://www.youtube.com/playlist?list=PLMuAiTLyB1bYD3KIDLrAOpURpw0jibHS0)!
 
-**IMPORTANT: Enable close captioning (CC) for instructions!
+> IMPORTANT: Enable close captioning (CC) for instructions!
 
 ### Part 1: Adding the plugin to a person
 

@@ -3,3 +3,5 @@ Timeline is an advanced plugin for Virt-A-Mate that allows creating animations u
 In a nutshell, each controllers (the thing you select an move around in Virt-A-Mate) gets assigned a position and rotation at a specific point in time. As the animation is played, they get interpolated between keyframes by following a specific curve. If this all sounds like gibberish, please go read a quick overview about keyframe animations, or just try it and see for yourself.
 
 Start by checking out the [Getting Started](https://github.com/acidbubbles/vam-timeline/wiki/Getting-Started) guide, or see some [tutorial videos](https://github.com/acidbubbles/vam-timeline/wiki/References) that were created by the community.
+
+If you like what I do, subscribe to my [Patreon](https://www.patreon.com/acidbubbles) and get new features and plugins early!

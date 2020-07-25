@@ -6,10 +6,10 @@ I suggest you create a backup of your scene. While I do my best to avoid breakin
 2. Under every atom containing Timeline, use Select file and select the new version
 3. Once every atom has been updated, check that everything still works. You can save your scene, it's now referencing the latest version!
 
-Alternative method 1:
+## Alternative method 1:
 
 You can exit vam, delete the old version's var file. When you re-open your scene, VaM will automatically point to the latest Timeline version available.
 
-Alternative method 2:
+## Alternative method 2:
 
 Alternatively, you can "find an replace" in the scene's json.

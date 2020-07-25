@@ -4,6 +4,8 @@
 
 [Getting started](https://github.com/acidbubbles/vam-timeline/wiki/Getting-started)
 
+[Updating](https://github.com/acidbubbles/vam-timeline/wiki/Updating)
+
 [Video tutorials](https://github.com/acidbubbles/vam-timeline/wiki/Video-tutorials)
 
 [External references](https://github.com/acidbubbles/vam-timeline/wiki/External-references)

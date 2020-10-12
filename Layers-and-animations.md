@@ -11,4 +11,4 @@ When you play an animation, if a 'Next Animation' is setup in the [sequence scre
 
 You can also create animation groups for randomization by naming them with a prefix, like `Idle/1` for example. You'll then be able to randomize animations within that group by choosing `Idle/*` in the Next Animation field.
 
-When the animation is playing, switching animations will blend. The Blend Duration configured in the [Edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen) will define for how long will the blending last.
+When the animation is playing, switching animations will blend. The Blend Duration configured in the [sequence screen](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen) will define for how long will the blending last.

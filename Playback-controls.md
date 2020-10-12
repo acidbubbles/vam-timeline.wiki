@@ -1,6 +1,6 @@
 ![Playback controls](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-animations.png)
 
-The playback controls allows you to navigate and make edits to the animations. On the top you will find the tabs, and on the left, the playback controls themselves. On the right is the "screen", which can be accessed using the tabs as well as buttons in italic.
+The playback controls allow you to navigate and make edits to the animations. On the top, you will find the tabs, and on the left, the playback controls themselves. On the right is the "screen", which can be accessed using the tabs as well as buttons in italic.
 
 ## Tabs
 
@@ -8,8 +8,9 @@ Tabs are the main way to navigate screens. They will update the right side of th
 
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen) lets you see and manage all animations and layers
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen) lets you see all targets and make modifications to them
-- [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen) lets you configure animation name, sequencing, looping and other options
-- [More...](https://github.com/acidbubbles/vam-timeline/wiki/More-screen) allows importing and exporting animations, and offers more advanced features such as bulk edit and mocap.
+- [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen) lets you configure the animation's name, length, looping, and other options
+- [Sequence](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen) lets you configure sequencing and blending
+- [More...](https://github.com/acidbubbles/vam-timeline/wiki/More-screen) allows importing and exporting animations and offers more advanced features such as bulk edit and mocap.
 
 When Virt-A-Mate is in play mode, Timeline will be [locked](https://github.com/acidbubbles/vam-timeline/wiki/Lock-screen).
 
@@ -27,13 +28,13 @@ Displays and controls the animation time. It will snap to the value defined in t
 - <kbd>+1s</kbd> Moves forward one second from the current time.
 - <kbd>&gt; ƒ</kbd> Moves forward one frame. When targets are selected in the dope sheet, it will only cycle frames within the selected targets.
 
-## ► Seq
+## ► All
 
-Starts the current animation and all "default" animations on other layers. If a next animation is configured, it will sequence after the configured time. Use to preview the final result.
+Starts the current animation and all "default" animations on other layers. Sequenced animations will play if configured.
 
-## ► Clip
+## ► [Clip]
 
-Starts the current animation, or resumes it if paused. Does not affect other layers, but will play on other atoms with matching animation names. If a next animation is configured, it will be ignored. Use to work on the current clip.
+Starts the current animation, or resumes it if paused. Does not affect other layers, but will play other atoms with matching animation names. It will not play sequenced animations. Use to work on the current clip.
 
 ## ■ Stop
 
@@ -41,7 +42,7 @@ When playing, pauses the animation at the current time. When paused, resets the 
 
 ## Dope sheet
 
-This shows you all animated targets, and are their keyframes.
+This shows you all animated targets and their keyframes.
 
 You can click on a target name to select it, again to deselect it. Selected targets will affect many features of Timeline, such as frame navigation, mocap import, change curve, etc.
 
@@ -60,17 +61,16 @@ You can also click on a keyframe to select that target and move the scrubber to 
 
 This will change the curve type at the current time for all keyframes of selected targets.
 
-- `Leave As-Is`: Will not change the in and out tangent. Useful when the animation was created outside of Timeline.
-- `Flat`: Default curve type for float params. Animation will slow down to zero, and re-accelerate again. This will never overshoot.
-- `Flat (Long)`: Same as `Flat` but with a longer flat time.
+- `Smooth (Global)`: Attempts to make the curve as smooth as possible. Every keyframe will be affected. Ideal for loops with regular movement.
+- `Smooth (Local)`: Default curve type. Attempts to keep the curve speed smooth through the keyframe. Only affects the segments before and after the keyframe. May overshoot. Ideal for most human movements.
 - `Linear`: Abrupt stop and start. Useful for when an object hits something without bouncing.
-- `Smooth`: Default curve type for controllers. Attempts to keep the curve speed smooth through the keyframe. May overshoot.
-- `Constant`: Change value at the keyframe time without interpolation. Useful for eye movements or "teleportation".
-- `Bounce`: Accelerates towards the keyframe, and immediately change direction with the same force. Simulates a bouncing effect.
+- `Constant`: Change value at the keyframe time without interpolation. Ideal for eye movements or "teleportation".
+- `Flat`: The animation will slow down to constant speed, and re-accelerate again. This will never overshoot, and is ideal for the top or bottom of a curve, for example for a smile morph.
+- `Bounce`: Accelerates towards the keyframe, and immediately change direction with the same force. Ideal for a bouncing effect.
 - `Linear -> Flat`: Linear curve followed by a flat curve. Useful for feet leaving the ground.
-- `Flat -> Linear`: Flat curve followed by linear curve.
-- `Copy Previous Keyframe`: Default for the last frame of non-looping controller targets. This is a special curve type that will always copy the same values as the previous keyframe. This is useful as you create a non-looping animation from scratch, as this avoids your last frame "going back" to the first frame. This curve type will clear as soon as you change that controller's position or rotation.
+- `Flat -> Linear`: Flat curve followed by a linear curve.
+- `Copy Previous Keyframe`: Default for the last frame of non-looping controller targets. This is a special curve type that will always copy the same values as the previous keyframe. This lets you create a non-looping animation from scratch, and avoids your last frame "going back" to the first frame. This curve type will clear as soon as you change that controller's position or rotation.
 
 ## Curves viewer
 
-This is helpful to see what the result curve looks like. Right now, this is only a viewer and no modifications can be done in that component.
+This is helpful to see what the resulting curve looks like. Right now, this is only a viewer and no modifications can be done in this component.

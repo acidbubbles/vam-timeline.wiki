@@ -1,5 +1,6 @@
 - **Animation**: A series of keyframes for a given list of targets. Also called a "clip"..
-- **Controller**: Either the "Controller" plugin, or a "Free Controller V3".
+- **Blending**: The effect of moving smoothly from one animation to another.
+- **Controller**: Either the "Controller" plugin, or a "Free Controller V3" (the built-in Virt-A-Mate node used to pose atoms).
 - **Curve**: Interpolated values between keyframes. This is what makes animations smooth with very few keyframes.
 - **Dope sheet**: A view of all animated targets and their keyframes
 - **Free Controller V3**: A node that can be moved in game space, and controls the position and rotation of something. For example, the head or right hand control, or for other atoms, the "control", also called "root control".
@@ -10,3 +11,4 @@
 - **Time**: Usually refers to the time within an animation. For example, if mid way in a 2 seconds animation, the "time" will be 1 second.
 - **Scrubber**: The component used to move the current time in the animation
 - **Target**: Something that is animated, such as a controller, a storable float param, or a set of triggers.
+- **Weight**: How much effect does something has over something else.

@@ -27,11 +27,11 @@ Left panel
 
 Right panel
 
-- [Animations tab](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen)
-- [Targets tab](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen)
-- [Edit tab](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen)
+- [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen)
+- [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen)
+- [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen)
 - [Sequence](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen)
-- [More... tab](https://github.com/acidbubbles/vam-timeline/wiki/More-screen)
+- [More...](https://github.com/acidbubbles/vam-timeline/wiki/More-screen)
 
 Tabs - Animations
 

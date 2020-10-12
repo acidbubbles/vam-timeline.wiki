@@ -41,6 +41,7 @@ Tabs - Animations
 Tabs - Targets
 
 - [Add/remove targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-remove-targets-screen)
+- [Controller settings](https://github.com/acidbubbles/vam-timeline/wiki/Controller-settings-screen)
 
 Tabs - More
 

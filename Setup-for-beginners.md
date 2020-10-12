@@ -11,4 +11,4 @@ In Virt-A-Mate:
 8. On the left bar, find `Acidbubbles.Timeline`, and click on it. On the right, select `VamTimeline.AtomPlugin.cslist`.
 9. Click 'Open custom UI'
 
-You're in!
+You're in! You can move on to the [Getting started](https://github.com/acidbubbles/vam-timeline/wiki/Getting-started) section to see how to create your first animation.

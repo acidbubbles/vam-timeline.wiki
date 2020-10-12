@@ -7,7 +7,7 @@ Example of layers and animations:
 - A breathing layer containing a "slow breathing" and "rapid breathing" animation, which control chest rotation, sternum size and open mouth.
 - A main layer could contain sequenced animations such as dancing, walking, etc. There is usually a "main layer", and often this will be the only layer.
 
-When you play an animation, if a 'Next Animation' is setup in the [edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen), it will automatically switch to that animation after the configured time.
+When you play an animation, if a 'Next Animation' is setup in the [sequence screen](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen), it will automatically switch to that animation after the configured time.
 
 You can also create animation groups for randomization by naming them with a prefix, like `Idle/1` for example. You'll then be able to randomize animations within that group by choosing `Idle/*` in the Next Animation field.
 

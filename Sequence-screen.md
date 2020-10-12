@@ -1,1 +1,1 @@
-![Lock screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-locked.png)
+![Lock screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-sequence.png)

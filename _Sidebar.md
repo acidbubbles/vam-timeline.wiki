@@ -30,8 +30,8 @@ Right panel
 - [Animations tab](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen)
 - [Targets tab](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen)
 - [Edit tab](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen)
+- [Sequence](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen)
 - [More... tab](https://github.com/acidbubbles/vam-timeline/wiki/More-screen)
-- [Lock](https://github.com/acidbubbles/vam-timeline/wiki/Lock-screen)
 
 Tabs - Animations
 

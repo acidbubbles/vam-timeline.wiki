@@ -1,11 +1,10 @@
-Download the `.var` file from the [Virt-A-Mate Hub](https://hub.virtamate.com/resources/timeline.94/), or for early access to releases, from [Patreon](https://www.patreon.com/acidbubbles). Put the downloaded file under `(Virt-A-Mate Install Folder)\AddonPackages`.
+Download the `.var` file from the [Virt-A-Mate Hub](https://hub.virtamate.com/resources/timeline.94/), or for early access to releases, from [Patreon](https://www.patreon.com/acidbubbles?filters[tag]=timeline). Put the downloaded file under `(Virt-A-Mate Install Folder)\AddonPackages`.
 
 In Virt-A-Mate:
 
 1. Enter `Edit` mode in the main Virt-A-Mate menu
 2. Add a Person atom (any atom type can be animated)
-3. Select any controller (the green boxes) on the person
-4. Click 'Select Root' at the top-left of the panel (unless you selected the root control)
+3. Select any controller (the green boxes) on the person, and click 'Select Root' at the top-left of the panel (unless you selected the root control). You can also use the "Cycle Select Person" icon  keyboard shortcut: <kbd>N</kbd> ) if the atom was a person.
 5. Select the 'Plugins' tab
 6. Click 'Add plugin'
 7. Click 'Select file'

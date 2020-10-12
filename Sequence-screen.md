@@ -6,7 +6,7 @@ This determines how the animations will sequence and blend.
 
 ## Master (atom controls others)
 
-When selected, whatever sequences are playingon this atom, will affect all other atoms sharing the same animation names. Note that this checkbox is not needed when scrubbing or playing an animation (it already affects all atoms by default).
+When selected, whatever sequences are playing on this atom, will affect all other atoms sharing the same animation names. Note that this checkbox is not needed when scrubbing or playing an animation (it already affects all atoms by default).
 
 ## Auto Play On Load
 
@@ -20,7 +20,7 @@ After the current animation is complete, which animation in the current to play 
 
 ## Play next in (seconds)
 
-After how much time should the `Next Animation` play. For looping animations this can be any value, for non-looping animations this cannot be changed and will automatically be the animation length minus the blend duration.
+After how much time should the `Next Animation` play. For looping animations this can be any value, for non-looping animations, this cannot be changed and will automatically be the animation length minus the blend duration.
 
 ## Prevent trigger interruptions
 
@@ -28,7 +28,7 @@ When checked, using the "Play ANIM" trigger will be ignored while this animation
 
 ## Blend-in Duration
 
-How much time should this animation take to blend to another. This is the out blending, not the in blending.
+The time it will take when playing this animation to transition from the current one.
 
 ## Preserve loops
 
@@ -40,7 +40,7 @@ Adds between 0 and the specified time to the "Play next in" option. For example,
 
 # Transition (auto keyframes)
 
-Sometimes you may want to create non looping animations to transition between two loops. This usually requires keeping the first frame synchronized with the last frame of the previous animation, and the last frame synchronized with the first frame of the next animation. When this option is enabled, these frames will always be synchronized automatically, so you only have to create the intermediate keyframes. This option is usually enabled automatically using the [add animations/layers screen](https://github.com/acidbubbles/vam-timeline/wiki/Add-animations-screen).
+Sometimes you may want to create non-looping animations to transition between two loops. This usually requires keeping the first frame synchronized with the last frame of the previous animation, and the last frame synchronized with the first frame of the next animation. When this option is enabled, these frames will always be synchronized automatically, so you only have to create the intermediate keyframes. This option is usually enabled automatically using the [add animations/layers screen](https://github.com/acidbubbles/vam-timeline/wiki/Add-animations-screen).
 
 ## Loop
 
@@ -48,11 +48,11 @@ See [Loop](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen#loop).
 
 ## Sync first frame with previous
 
-The first keyframe will always be overriden by the first animation that has it's "Play next" set to this animation.
+The first keyframe will always be overridden by the first animation that has it's "Play next" set to this animation.
 
 ## Sync last frame with next
 
-The last keyframe will always be overriden by the animation configured in "Play next".
+The last keyframe will always be overridden by the animation configured in "Play next".
 
 # Links
 

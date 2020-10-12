@@ -1,4 +1,4 @@
-![Controller settings screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-controller-setings.png)
+![Controller settings screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-controller-settings.png)
 
 Configures a controller for the context of the current animation.
 

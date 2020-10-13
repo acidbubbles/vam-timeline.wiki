@@ -5,3 +5,9 @@ The most important ones you need to be aware of are:
 - `Play [ANIMATION NAME]`: Blends the specific animation in. This is the same as the Play button in the [animations screen](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen).
 - `Speed [ANIMATION NAME]`: Changes the speed of a specific animation. This is the same as the Speed (local) slider in the [edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen).
 - `Weight [ANIMATION NAME]`: Changes how much will the animation affect the targets. This is the same as the Weight slider in the [edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen).
+
+You can also use these:
+
+- `Locked` prevents any keyframes from being created. This can be useful when other plugins interfere with Timeline.
+- `Play` will play whatever animation is currently selected, as well as the default animation of all other layers.
+- `Speed` controls the speed of all animations at once. It is cumulative with the per-animation speed.

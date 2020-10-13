@@ -1,3 +1,5 @@
-When playing an animation, any atoms sharing the same animation name will play and stop together. For example, if atom 1 has animations anim A and anim B, and atom 2 has animations anim B and anim C, that means playing anim B on any of the atoms will play, scrub and stop on both atoms.
+When playing an animation, any atoms sharing the same animation name will play and stop in sync. For example, if atom 1 has animations "Anim A" and "Anim B", and atom 2 has animations "Anim B and Anim C", then playing "Anim B" on any of the atoms will play, scrub and stop on both atoms.
 
-You can also create and synchronize animation properties easily in the [manage animations screen](https://github.com/acidbubbles/vam-timeline/wiki/Manage-animations-screen).
+To make it easier to create animations in all atoms at once, you can let Timeline create it for you in the [manage animations screen](https://github.com/acidbubbles/vam-timeline/wiki/Manage-animations-screen).
+
+Sequences will _not_ automatically have all atoms change. If you want to control all sequences in a single atom, you can configure an atom as the master in the [sequence screen](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen#master-atom-controls-others).

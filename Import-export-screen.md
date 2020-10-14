@@ -1,5 +1,9 @@
 ![Import/export screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-import-export.png)
 
+Accessible from the [more screen](https://github.com/acidbubbles/vam-timeline/wiki/More-screen).
+
+Allows importing and exporting animations to files.
+
 ## Import animation
 
 When you import an animation, if you have an animation with a conflicting name, a new one will be created to avoid overwriting.

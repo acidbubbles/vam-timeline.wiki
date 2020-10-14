@@ -6,6 +6,8 @@ If the checkbox is checked on a target, it means there is a keyframe at the curr
 
 Note that if you have currently selected targets, only those targets will be shown, making it easier to work on a subset of your targets without scrolling. To see everything while having a selection, uncheck the "Filter unselected targets" checkbox.
 
+You can [add targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-remove-targets-screen) or [edit controller settings, e.g. parenting](https://github.com/acidbubbles/vam-timeline/wiki/Controller-settings-screen) from here.
+
 ## Trigger targets
 
 You can create multiple trigger tracks. Each track will invoke the start, transition, and end triggers based on that track's keyframe. Learn more about them in the [targets page](https://github.com/acidbubbles/vam-timeline/wiki/Targets#triggers)

@@ -1,0 +1,1 @@
+Timeline will only record new keyframes when Virt-A-Mate is in Edit mode. When a scene is in Play mode, manually moving controllers will _not_ create keyframes.

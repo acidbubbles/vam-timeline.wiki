@@ -1,6 +1,8 @@
 ![Manage animations screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-animations-manage.png)
 
-Managing the list of animations and layers.
+Accessible from the [animations screen](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen).
+
+From here you can re-order and delete animations and layers.
 
 ## Reorder animation (move up / down)
 

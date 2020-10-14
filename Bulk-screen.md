@@ -1,5 +1,7 @@
 ![Bulk screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-bulk.png)
 
+Accessible from the [more screen](https://github.com/acidbubbles/vam-timeline/wiki/More-screen).
+
 This screen can be used for making changes on multiple keyframes at once.
 
 ## Selection Range

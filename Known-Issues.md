@@ -1,1 +1,3 @@
 - Some morphs conflict with each other. For example, the `Right Hand Grasp` controls the thumb, so the `Right Thumb Grasp` morphs will be ignored when the former is animated.
+- Comply will not record keyframes. This is expected, since Comply will register keyframes all the time during playback and normal interactions with other controllers.
+- While it is possible to assign the same name to multiple animations in different layers and have them behave like one, it is not a supported option just yet. It's working but there has only been limited testing.

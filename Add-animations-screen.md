@@ -1,6 +1,8 @@
 ![Add animations screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-animations-add.png)
 
-Add new animations.
+Accessible from the [animations screen](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen).
+
+From here you can add new animations.
 
 ## Create Animation From Current Frame
 

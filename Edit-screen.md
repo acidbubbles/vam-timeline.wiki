@@ -1,16 +1,16 @@
 ![Edit screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-edit.png)
 
-This configures the animation.
+This is where you can configure the current animation.
 
 # Name
 
 ## Layer Name
 
-The name of this animation's layer. This will rename the layer for all animations sharing that layer.
+The name of this animation's layer. This will rename the layer for all animations sharing that layer. Learn more in the [layers page](https://github.com/acidbubbles/vam-timeline/wiki/Layers-and-animations).
 
 ## Animation Name
 
-The name of the animation. If your animation name containers a `/`, for example, `Idle/Standing`, sequencing will be able to randomize animations.
+The name of the animation. If your animation name contains a `/`, for example `Idle/Standing`, [sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen#play-next) will be able to randomize animations within that group.
 
 # Speed
 
@@ -32,11 +32,11 @@ Whether the animation should loop. When looping, the last keyframe becomes non-e
 
 This allows resizing the current animation:
 
-- `Crop/Extend End`: Adds a keyframe; if resizing smaller than the animation length, will delete keyframes. If you only have two keyframes, it will move the last one.
-- `Crop/Extend Begin`: Adds a keyframe at the beginning and offsets everything else; if resizing smaller than the animation length, will delete keyframes. If you only have two keyframes, it will move the last one.
-- `Crop/Extend (Time)`: Moves frames before and after the current time, effectively spacing keyframes around the current time.
+- `Crop/Extend (End)`: Adds a keyframe; if resizing smaller than the animation length, will delete keyframes at the end. It will also create a keyframe at the new length's position if one doesn't already exist.
+- `Crop/Extend (Begin)`: Adds a keyframe at the beginning and offsets everything else; if resizing smaller than the animation length, will delete keyframes at the beginning.
+- `Crop/Extend (Time)`: Moves frames after the current time, effectively spacing keyframes around the current time.
 - `Stretch`: Extends all keyframe duration, effectively changing the speed of the animation.
-- `Loop`: Adds keyframes by repeating the first ones, looping the animation.
+- `Loop`: Adds keyframes by repeating the animatio, looping the animation. Reducing the animation length behaves like Crop/Extend (End).
 
 Select a new length (in seconds), and press Apply to make the change. The slider will snap to the [Snap](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen#snap) setting.
 
@@ -49,6 +49,8 @@ Specifies how strongly will this animation affect their targets. A 0.5 weight me
 ## Ensure Quaternion Continuity
 
 Quaternions represent an "application of a rotation", not a "value of rotation", which is a good thing usually but can give surprising results when animating. This is usually on. The only case when this should be off is if you have an "insolvable quaternion alignment issue" and the animation actually looks okay without it.
+
+Because of the unpredictable nature of sequencing, it is still possible during blending that quaternion continuity will not be respected, resulting in small anomalies at the end of the blending.
 
 ## Linked Animation Pattern
 

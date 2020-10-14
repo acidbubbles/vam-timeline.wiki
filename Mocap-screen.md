@@ -1,6 +1,8 @@
 ![Mocap screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-mocap.png)
 
-This imports a Virt-A-Mate recorded animation (e.g. motion capture) as a timeline animation. Because recorded animations are just a series of specific position, there is no perfect way to translate this to curves.
+Accessible from the [more screen](https://github.com/acidbubbles/vam-timeline/wiki/More-screen).
+
+Imports a Virt-A-Mate recorded animation (e.g. motion capture) as a timeline animation. Because recorded animations are just a series of specific position, there is no perfect way to translate this to curves.
 
 ## Import options
 

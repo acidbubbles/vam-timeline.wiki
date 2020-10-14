@@ -1,5 +1,7 @@
 ![More screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets-add.png)
 
+Accessible from the [targets screen](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen).
+
 This is where you will decide what should be controlled by the animation or not.
 
 ## Add triggers track

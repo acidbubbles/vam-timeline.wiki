@@ -10,7 +10,7 @@ The name of this animation's layer. This will rename the layer for all animation
 
 ## Animation Name
 
-The name of the animation. If your animation name contains a `/`, for example `Idle/Standing`, [sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen#play-next) will be able to randomize animations within that group.
+The name of the animation. If your animation name contains a `/`, for example, `Idle/Standing`, [sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen#play-next) will be able to randomize animations within that group.
 
 # Speed
 
@@ -36,7 +36,7 @@ This allows resizing the current animation:
 - `Crop/Extend (Begin)`: Adds a keyframe at the beginning and offsets everything else; if resizing smaller than the animation length, will delete keyframes at the beginning.
 - `Crop/Extend (Time)`: Moves frames after the current time, effectively spacing keyframes around the current time.
 - `Stretch`: Extends all keyframe duration, effectively changing the speed of the animation.
-- `Loop`: Adds keyframes by repeating the animatio, looping the animation. Reducing the animation length behaves like Crop/Extend (End).
+- `Loop`: Adds keyframes by repeating the animation, looping the animation. Reducing the animation length behaves like Crop/Extend (End).
 
 Select a new length (in seconds), and press Apply to make the change. The slider will snap to the [Snap](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen#snap) setting.
 

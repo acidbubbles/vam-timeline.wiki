@@ -20,7 +20,9 @@ After the current animation is complete, which animation in the current to play 
 
 ## Play next in (seconds)
 
-After how much time should the `Next Animation` play. For looping animations this can be any value, for non-looping animations, this cannot be changed and will automatically be the animation length minus the blend duration.
+After how much time should the `Next Animation` play. For looping animations this can be any value. For non-looping animations, this cannot be changed and will automatically be the animation length minus the blend duration.
+
+You can change the value to 0 and the animation will loop forever.
 
 ## Prevent trigger interruptions
 

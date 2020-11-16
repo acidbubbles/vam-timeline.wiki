@@ -6,7 +6,7 @@ This determines how the animations will sequence and blend.
 
 ## Master (atom controls others)
 
-This is an atom-level setting (affects all animations). When selected, whatever sequences are playing on this atom will affect all other atoms sharing the same animation names. Note that this checkbox is not needed when scrubbing or playing an animation (it already affects all atoms by default).
+This is an atom-level setting (affects all animations). When selected, whatever sequences are playing on this atom will affect all other atoms sharing the same animation names. Note that this checkbox does not affect whether playing an animation also affects other atoms (this happens by default), it only affects animations launched through sequencing.
 
 ## Auto Play On Load
 

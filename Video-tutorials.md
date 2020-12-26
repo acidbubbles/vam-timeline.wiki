@@ -4,11 +4,11 @@ Check out the [video tutorials on YouTube](https://www.youtube.com/watch?v=wzhBC
 
 ### Part 1: Adding the plugin to a person
 
-[![Part 1: Adding the plugin to a person](https://img.youtube.com/vi/LsueD6zCZpw/0.jpg)](https://www.youtube.com/watch?v=LsueD6zCZpw)
+[![Part 1: Adding the plugin to a person](https://img.youtube.com/vi/wzhBCz9TP6U/0.jpg)](https://www.youtube.com/watch?v=wzhBCz9TP6U)
 
 ### Part 2: Animate a controller
 
-[![Part 2: Animate a controller](https://img.youtube.com/vi/wzhBCz9TP6U/0.jpg)](https://www.youtube.com/watch?v=wzhBCz9TP6U)
+[![Part 2: Animate a controller](https://img.youtube.com/vi/LsueD6zCZpw/0.jpg)](https://www.youtube.com/watch?v=LsueD6zCZpw)
 
 ### Part 3: Animate a morph
 

@@ -1,13 +1,3 @@
-I recommend [LFE's Keyboard Shortcuts plugin](https://github.com/lfe999/KeyboardShortcuts) to control keyframes.
+I recommend my [Keybindings](https://github.com/acidbubbles/vam-keybindings) plugin (see on [Virt-A-Mate Hub](https://hub.virtamate.com/resources/keybindings.4400/)) for professional bindings that you can use in all scenes and atoms.
 
-You can also use the [Controller](https://github.com/acidbubbles/vam-timeline/wiki/Floating-UI) which comes with basic shortcuts support:
-
-- <kbd>Page Up</kbd> Previous atom
-- <kbd>Page Down</kbd> Next atom
-- <kbd>Up</kbd> Previous animation
-- <kbd>Down</kbd> Next animation
-- <kbd>Left</kbd> Previous keyframe
-- <kbd>Right</kbd> Next keyframe
-- <kbd>Esc</kbd> Stop current animation
-- <kbd>Space</kbd> Play current animation
-- <kbd>1</kbd> - <kbd>9</kbd> Quick select animation
+You can also use the excellent [LFE's Keyboard Shortcuts plugin](https://github.com/lfe999/KeyboardShortcuts) for scene-specific bindings.

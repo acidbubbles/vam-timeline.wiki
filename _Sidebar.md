@@ -26,7 +26,7 @@ Left panel
 
 - [Playback controls](https://github.com/acidbubbles/vam-timeline/wiki/Playback-controls)
 
-Right panel
+Tabs
 
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen)
@@ -47,9 +47,14 @@ Tabs - Targets
 Tabs - More
 
 - [Import/export](https://github.com/acidbubbles/vam-timeline/wiki/Import-export-screen)
+- [Scene animation import](https://github.com/acidbubbles/vam-timeline/wiki/Mocap-screen)
+- [Record](https://github.com/acidbubbles/vam-timeline/wiki/Record-screen)
+- [Reduce](https://github.com/acidbubbles/vam-timeline/wiki/Reduce-screen)
 - [Bulk](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-screen)
-- [Mocap](https://github.com/acidbubbles/vam-timeline/wiki/Mocap-screen)
 - [Advanced keyframe tools](https://github.com/acidbubbles/vam-timeline/wiki/Advanced-keyframe-tools-screen)
+- [Diagnostics](https://github.com/acidbubbles/vam-timeline/wiki/Diagnostics-screen)
 - [Options](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen)
+- [Logging](https://github.com/acidbubbles/vam-timeline/wiki/Logging-screen)
+- [Help](https://github.com/acidbubbles/vam-timeline/wiki/Help-screen)
 
 [Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)

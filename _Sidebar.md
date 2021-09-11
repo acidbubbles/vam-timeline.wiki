@@ -13,7 +13,7 @@
 Concepts
 
 - [Terminology](https://github.com/acidbubbles/vam-timeline/wiki/Terminology)
-- [Layers, groups and animation sets](https://github.com/acidbubbles/vam-timeline/wiki/Layers-groups-and-animation-sets)
+- [Layers, groups and animation sets](https://github.com/acidbubbles/vam-timeline/wiki/Layers%2C-groups-and-animation-sets)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets)
 - [Multiple atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-atoms)
 - [Parenting](https://github.com/acidbubbles/vam-timeline/wiki/Parenting)

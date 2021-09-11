@@ -8,6 +8,8 @@ The most important ones you need to be aware of are:
 
 You can also use these:
 
+- `Next Animation (Main Layer)` and `Previous Animation (Main Layer)` to navigate animations.
 - `Locked` prevents any keyframes from being created. This can be useful when other plugins interfere with Timeline.
 - `Play` will play whatever animation is currently selected, as well as the default animation of all other layers.
-- `Speed` controls the speed of all animations at once. It is cumulative with the per-animation speed.
+- `Speed` controls the speed of all animations at once (global). It is cumulative with the per-animation speed (local).
+- `StopAndReset` will reset all animations to their initial state.

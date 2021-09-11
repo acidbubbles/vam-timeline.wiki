@@ -1,3 +1,65 @@
-I recommend my [Keybindings](https://github.com/acidbubbles/vam-keybindings) plugin (see on [Virt-A-Mate Hub](https://hub.virtamate.com/resources/keybindings.4400/)) for professional bindings that you can use in all scenes and atoms.
+I recommend the [Keybindings plugin](https://hub.virtamate.com/resources/keybindings.4400/) for professional bindings that you can use in all scenes and atoms.
 
-You can also use the excellent [LFE's Keyboard Shortcuts plugin](https://github.com/lfe999/KeyboardShortcuts) for scene-specific bindings.
+- `OpenUI`
+- `OpenUI_AnimationsTab`
+- `OpenUI_AddAnimationsTab`
+- `OpenUI_ManageAnimationsTab`
+- `OpenUI_TargetsTab`
+- `OpenUI_AddRemoveTargetsTab`
+- `OpenUI_EditTab`
+- `OpenUI_SequenceTab`
+- `OpenUI_MoreTab`
+- `OpenUI_MoreTab_ImportExportAnimations`
+- `OpenUI_MoreTab_BulkChanges`
+- `OpenUI_MoreTab_Mocap`
+- `OpenUI_MoreTab_Record`
+- `OpenUI_MoreTab_Reduce`
+- `OpenUI_MoreTab_AdvancedKeyframeTools`
+- `OpenUI_MoreTab_Diagnostics`
+- `OpenUI_MoreTab_Options`
+- `OpenUI_MoreTab_Logging`
+- `PreviousFrame`
+- `NextFrame`
+- `PreviousAnimationInCurrentLayer`
+- `NextAnimationInCurrentLayer`
+- `PreviousAnimationInMainLayer`
+- `NextAnimationInMainLayer`
+- `PreviousLayer`
+- `NextLayer`
+- `PlayCurrentClip`
+- `PlayAll`
+- `Stop`
+- `StopAndReset`
+- `StopAllSceneAnimations`
+- `TogglePause`
+- `RewindSecond`
+- `RewindTenthOfASecond`
+- `SnapToSecond`
+- `ForwardTenthOfASecond`
+- `ForwardSecond`
+- `AddTarget_SelectedController`
+- `Keyframe_Cut`
+- `Keyframe_Copy`
+- `Keyframe_Paste`
+- `Keyframe_Delete`
+- `Keyframe_SetCurveType_SmoothLocal`
+- `Keyframe_SetCurveType_SmoothGlobal`
+- `Keyframe_SetCurveType_Linear`
+- `Keyframe_SetCurveType_Flat`
+- `Keyframe_Add_CurrentController`
+- `Keyframe_Add_AllControllerTargets`
+- `ZoomIn`
+- `ZoomOut`
+- `ZoomMoveBackward`
+- `ZoomMoveForward`
+- `ZoomReset`
+- `Lock`
+- `Unlock`
+- `ApplyPose`
+- `SavePose`
+- `StartRecord`
+- `AddTarget_SelectControllerFromScene`
+- `Logging_EnableDefaultThis`
+- `Logging_EnableDefaultAll`
+
+Alternatively, check out [LFE's Keyboard Shortcuts plugin](https://github.com/lfe999/KeyboardShortcuts) for scene-specific bindings.

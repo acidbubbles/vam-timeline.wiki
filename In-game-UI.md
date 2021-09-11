@@ -2,6 +2,6 @@
 
 This allows creating a floating control panel that allows full control of all animations without having to go back to each atom's plugin panel.
 
-To use it, create a `Simple Sign` atom and add the `VamTimeline.Controller.cslist` plugin to it. This is optional, but practical!
+To use it, create a `Simple Sign` atom and add the `VamTimeline.Controller.cslist` plugin to it. This is optional, but useful!
 
-You can hide the panel before publishing a scene in the plugin's settings, and optionally enable [keyboard shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts).
+You can hide the panel before publishing a scene in the plugin's settings in the plugin's options.

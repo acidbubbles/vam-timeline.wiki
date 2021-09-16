@@ -53,6 +53,9 @@ I recommend the [Keybindings plugin](https://hub.virtamate.com/resources/keybind
 - `ZoomMoveBackward`
 - `ZoomMoveForward`
 - `ZoomReset`
+- `Toggle_DopeSheetMode`
+- `Toggle_ExpandCollapseRightPanel`
+- `Toggle_SelectAllTargets`
 - `Lock`
 - `Unlock`
 - `ApplyPose`

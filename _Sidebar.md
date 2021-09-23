@@ -59,4 +59,8 @@ Tabs - More
 - [Logging](https://github.com/acidbubbles/vam-timeline/wiki/Logging-screen)
 - [Help](https://github.com/acidbubbles/vam-timeline/wiki/Help-screen)
 
+Tips
+
+- [Subtitles](https://github.com/acidbubbles/vam-timeline/wiki/Subtitles)
+
 [Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)

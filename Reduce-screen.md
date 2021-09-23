@@ -1,4 +1,4 @@
-![Reduce screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-reduce2.png)
+![Reduce screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-reduce.png)
 
 Accessible from the [more screen](https://github.com/acidbubbles/vam-timeline/wiki/More-screen).
 

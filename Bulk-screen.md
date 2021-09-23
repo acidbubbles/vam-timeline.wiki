@@ -26,5 +26,6 @@ This is a very powerful option that lets you offset all keyframes of controllers
 
 Click on <kbd>Start offset controllers mode...</kbd>, make the changes you need without changing the time, and press apply when you're done.
 
+- `Move relative to root` will offset the whole Timeline animation. Choose this mode, move the root controller, and apply.
 - `Pivot` allows you to reorient an animation. For example, imagine the right hand pushing forward. If you use the pivot mode to rotate the hand sideways, it'll then push sideways.
 - `Offset` mode will move the hand sideways but it'll still move forward. Pivot mode is useful when you need to reorient and realign controllers, and offset is useful if the movement is right but the position/angle is wrong, such as misaligned mocap recordings.

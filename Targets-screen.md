@@ -24,6 +24,6 @@ By selecting the small arrow, you can go to the controller properties or edit Ti
 
 If you want to use [parenting](https://github.com/acidbubbles/vam-timeline/wiki/Parenting), it is recommended to do so in the [settings screen](https://github.com/acidbubbles/vam-timeline/wiki/Controller-settings-screen), which will allow per-animation parenting and parenting blending.
 
-## Float param targets
+## Float param / morph targets
 
-You can modify the slider directly to create a keyframe. You can select the small arrow to open advanced options, such as the ability to increase range or select the default value.
+You can modify the slider directly to create a keyframe. You can select the small arrow to open advanced options, such as the ability to increase range or select the default value. Note that even if the animation curves sets values outside of the allowed range, Timeline will clamp values before sending them to the float param.

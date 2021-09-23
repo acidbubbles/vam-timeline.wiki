@@ -1,0 +1,3 @@
+Use [VAMOverlays](https://hub.virtamate.com/resources/vamoverlays.2438/) by [hazmhox](https://hub.virtamate.com/members/hazmhox.351/) to show subtitles.
+
+Add a [trigger track](https://github.com/acidbubbles/vam-timeline/wiki/Targets#triggers), and in the first keyframe, trigger the `Set and show subtitles` storable with the desired text. Do not add other triggers in that track, so it only triggers once for looping animations.

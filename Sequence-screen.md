@@ -12,6 +12,18 @@ This is an atom-level setting (affects all animations). When selected, whatever 
 
 When loading the scene, if enabled, the animation will start playing immediately. This also affects which animation within a layer will be played what "Seq" (play all) is invoked.
 
+## Blend-in Duration
+
+The time it will take when playing this animation to transition from the current one. Ignored when using a [pose](https://github.com/acidbubbles/vam-timeline/wiki/Pose).
+
+## Preserve loops
+
+When playing an animation using a trigger or automatic sequencing, loops will only play when the previous loop has completed. That that when loop 1 reaches the keyframe 0, loop 2 will start, ensuring they will loop in sync.
+
+## Prevent trigger interruptions
+
+When checked, using the "Play ANIM" trigger will be ignored while this animation is playing. Useful for transition animations launched by collision triggers.
+
 # Sequencing
 
 ## Play next
@@ -24,21 +36,19 @@ After how much time should the `Next Animation` play. For looping animations thi
 
 You can change the value to 0 and the animation will loop forever.
 
-## Prevent trigger interruptions
+## Random group weight
 
-When checked, using the "Play ANIM" trigger will be ignored while this animation is playing. Useful for transition animations launched by collision triggers.
+Whenever this animation is part of a randomized group (either `(Randomize)` or `Group/*`), this will affect the chances of this animation being selected. For example, a weight of 2 means twice the chances of being selected compared to a weight of 1.
 
-## Blend-in Duration
-
-The time it will take when playing this animation to transition from the current one.
-
-## Preserve loops
-
-When playing an animation using a trigger or automatic sequencing, loops will only play when the previous loop has completed. That that when loop 1 reaches the keyframe 0, loop 2 will start, ensuring they will loop in sync.
-
-## Randomize time range (seconds)
+## Add random time range
 
 Adds between 0 and the specified time to the "Play next in" option. For example, if "Play next in" is set to 2 seconds, and you configure 4 seconds here, that means the animation will loop for a random duration between 2 seconds and 6 seconds. If the "Preserve loops" checkbox is ticked, it will randomize complete loops.
+
+# Sync
+
+## Anim set (sync across layers)
+
+If a value is set, this animation will be part of this animation set. Whenever an animation is played on any other layer with this set, this animation (or the first animation on this layer) within the same set will play. The same behavior will affect also other atoms. For example, if Atom#1 has Anim1 in set MySet, and Atom#2 has Anim2 in set MySet, playing Anim1 will also trigger Anim2. This can be useful when multiple animations were made to work together.
 
 # Transition (auto keyframes)
 
@@ -55,6 +65,18 @@ The first keyframe will always be overridden by the first animation that has it'
 ## Sync last frame with next
 
 The last keyframe will always be overridden by the animation configured in "Play next".
+
+# Fading (VAMOverlays)
+
+See [Transitions](https://github.com/acidbubbles/vam-timeline/wiki/Transitions)
+
+## Black time (global)
+
+How much time should be added after the fade out and before the fade in; this time is used to allow physics to settle before making things visible again to the user.
+
+## Overlays (global)
+
+Which atom with [VAMOverlays](https://hub.virtamate.com/resources/vamoverlays.2438/) should be used to run [transitions](https://github.com/acidbubbles/vam-timeline/wiki/Transitions).
 
 # Links
 

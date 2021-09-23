@@ -1,0 +1,1 @@
+Use [VAMOverlays](https://hub.virtamate.com/resources/vamoverlays.2438/) by [hazmhox](https://hub.virtamate.com/members/hazmhox.351/) to allow fade in and fade out transitions.

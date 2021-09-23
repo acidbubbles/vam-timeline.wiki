@@ -1,0 +1,1 @@
+You can use the built-in pose feature in the [edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen) to load a pose when switching to an animation.

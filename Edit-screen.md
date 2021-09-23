@@ -1,16 +1,16 @@
 ![Edit screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-edit.png)
 
-This is where you can configure the current animation.
+You can configure each animation here.
 
 # Name
 
 ## Layer Name
 
-The name of this animation's layer. This will rename the layer for all animations sharing that layer. Learn more in the [layers page](https://github.com/acidbubbles/vam-timeline/wiki/Layers-and-animations).
+The name of this animation's layer. This will rename the layer for all animations sharing that layer. Learn more in the [layers page](https://github.com/acidbubbles/vam-timeline/wiki/Layers%2C-groups-and-animation-sets).
 
 ## Animation Name
 
-The name of the animation. If your animation name contains a `/`, for example, `Idle/Standing`, [sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen#play-next) will be able to randomize animations within that group.
+The name of the animation. If your animation name contains a `/`, for example, `Idle/Standing`, [sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen#play-next) will be able to randomize animations within that `Idle` group.
 
 # Speed
 
@@ -39,6 +39,14 @@ This allows resizing the current animation:
 - `Loop`: Adds keyframes by repeating the animation, looping the animation. Reducing the animation length behaves like Crop/Extend (End).
 
 Select a new length (in seconds), and press Apply to make the change. The slider will snap to the [Snap](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen#snap) setting.
+
+# Pose
+
+See the [pose page](https://github.com/acidbubbles/vam-timeline/wiki/Pose) to learn how Timeline allows saving and loading poses, and how to use it in your animations.
+
+- `Save pose`: Overwrites the current pose with the current one.
+- `Pose: Include Root`: Whether the `control` node should be saved in the pose.
+- `Pose: Include Bones & Controls`: Whether the controllers (head, feet, etc) state should be saved; this includes whether nodes are on or off, parented, their position etc (including for off nodes).
 
 # Advanced
 

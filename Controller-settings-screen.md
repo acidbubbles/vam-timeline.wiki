@@ -13,6 +13,10 @@ This works like the built-in controller "Physics Link" option, however it offers
 
 # Options
 
+## Control position/rotation
+
+If toggled off, Timeline will not affect the target controller at all for this property.
+
 ## Weight
 
 This determines how much will the animation affect the controller position. For example, if you set the weight to 50%, it means every physics frame will move the node only halfway to where the animation should be.

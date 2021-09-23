@@ -47,6 +47,13 @@ See the [pose page](https://github.com/acidbubbles/vam-timeline/wiki/Pose) to le
 - `Save pose`: Overwrites the current pose with the current one.
 - `Pose: Include Root`: Whether the `control` node should be saved in the pose.
 - `Pose: Include Bones & Controls`: Whether the controllers (head, feet, etc) state should be saved; this includes whether nodes are on or off, parented, their position etc (including for off nodes).
+- `Pose: Include Pose Morphs`: Whether to include morphs in the pose (non-default morphs only will be saved).
+- `Pose: Use Merge Load`: Whether to keep current morphs; this can be surprising if you have morphs set to their default value, since it will not restore the morph in that case. Setting this to true will reset all pose morphs.
+- `Apply saved pose`: Applies to currently saved pose to the model (will not create keyframes).
+- `Clear saved pose`: Deletes the pose.
+- `Copy current pose`: Copies the current pose to the clipboard of the atom, so you can paste it in another animation; does not allow copy-pasting across atoms.
+- `Paste current pose`: Pastes the pose currently in the clipboard, but does not apply it immediately.
+- `Apply pose on transition`: Whether the pose should be applied when this Timeline animation is played. If on, this overrides blending (sets blending to zero).
 
 # Advanced
 

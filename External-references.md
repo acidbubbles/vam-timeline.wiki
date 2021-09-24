@@ -1,4 +1,4 @@
-Those are external references
+There aren't many references to Timeline specifically that are up to date.
 
 # Obsolete Timeline versions)
 

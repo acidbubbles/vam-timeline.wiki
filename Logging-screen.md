@@ -3,3 +3,18 @@
 Accessible from the [more screen](https://github.com/acidbubbles/vam-timeline/wiki/More-screen).
 
 This screen allows you to enable detailed logging, for complex scenes with triggers and sequences, it can make it easier to figure out what's going on.
+
+# Logging inclusions
+
+- General: High level events, such as when Timeline starts playing.
+- Triggers: When a trigger has been triggered.
+- Sequencing: When an animation has been started by sequencing.
+- Peer syncing: What atoms "publish" to other atoms, and what they "receive" from other atoms.
+
+# Logging options
+
+- Clear on play: Clears the message log when Timeline starts playing.
+
+# Sync to other atoms
+
+Use this to sync the logging inclusions on all other atoms of the scene.

@@ -12,6 +12,10 @@ Whether to play in real time (clock time) or in game (unity) time. The latter wi
 
 By default, if an animation is already blending (e.g. 50% of a 4-second blend in) and it has to blend out, it will blend out at the same speed (in in 2 seconds instead of 4 in this case). This results in predictable blend speeds. If however, you need blend to always happen in the specified time (so in 4 seconds in this case, therefore at half the speed) you can toggle this on.
 
+## Sync with other atoms
+
+When this is off, this atom will not publish or receive events from other atoms, even if they share the same animation name.
+
 ## Snap
 
 This controls how the scrubber snaps. If you want the scrubber to snap to every second, you set Snap to `1.000`.

@@ -8,6 +8,10 @@ Options for using Timeline.
 
 Whether to play in real time (clock time) or in game (unity) time. The latter will slow down when the CPU cannot keep up with the physics, so animations can play in slow motion. Clock time is better if you need to sync up with music for example, however game time will allow non-Timeline timings such as Animation Pattern to stay in sync, and will also avoid potential physics anomalies. When the CPU is fast enough for the VaM settings, both should play approximately at the same speed.
 
+## Force blend time
+
+By default, if an animation is already blending (e.g. 50% of a 4-second blend in) and it has to blend out, it will blend out at the same speed (in in 2 seconds instead of 4 in this case). This results in predictable blend speeds. If however, you need blend to always happen in the specified time (so in 4 seconds in this case, therefore at half the speed) you can toggle this on.
+
 ## Snap
 
 This controls how the scrubber snaps. If you want the scrubber to snap to every second, you set Snap to `1.000`.

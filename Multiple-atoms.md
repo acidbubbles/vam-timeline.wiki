@@ -7,3 +7,5 @@ To make it easier to create animations in all atoms at once, you can let Timelin
 Sequences will _not_ automatically have all atoms change. If you want to control all sequences in a single atom, you can configure an atom as the `master` in the [sequence screen](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen#master-atom-controls-others).
 
 If you have trouble following what's happening on your scene because it's too complex, you may want to try [logging](https://github.com/acidbubbles/vam-timeline/wiki/Logging-screen).
+
+Note that you can disable this behavior in the [options screen](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen#sync-with-other-atoms) if you prefer.

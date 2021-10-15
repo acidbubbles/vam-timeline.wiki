@@ -62,5 +62,5 @@ Tabs - More
 Tips
 
 - [Subtitles](https://github.com/acidbubbles/vam-timeline/wiki/Subtitles)
-
-[Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)
+- [Performance](https://github.com/acidbubbles/vam-timeline/wiki/Performance)
+- [Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)

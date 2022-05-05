@@ -13,6 +13,7 @@
 Concepts
 
 - [Terminology](https://github.com/acidbubbles/vam-timeline/wiki/Terminology)
+- [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations)
 - [Segments](https://github.com/acidbubbles/vam-timeline/wiki/Segments)
 - [Layers](https://github.com/acidbubbles/vam-timeline/wiki/Layers)
 - [Sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Sequencing)

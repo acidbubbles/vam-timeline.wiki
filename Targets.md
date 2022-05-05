@@ -23,3 +23,9 @@ Triggers allow changing the value of any storable of any type in Virt-A-Mate. Th
 Triggers will have a start event, a transition, and an end event. Start events will run whenever the animation enters the trigger keyframe and will end whenever the next keyframe is reached. For looping animations that have a single trigger, the end event will only be called when switching to another animation.
 
 You can create multiple trigger tracks to have many trigger transitions overlapping.
+
+You can enable the "live" option on trigger tracks to invoke triggers when scrubbing while the animation is not playing, and to enable audio sync. This allows you to scrub and hear the audio, and play audio clips at the right time when starting an animation in the middle.
+
+## Audio
+
+Audio tracks are simply trigger tracks with the "live" option turned on.

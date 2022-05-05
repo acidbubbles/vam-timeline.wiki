@@ -18,7 +18,7 @@ Concepts
 - [Layers](https://github.com/acidbubbles/vam-timeline/wiki/Layers)
 - [Blending and Sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Blending-and-Sequencing)
 - [Randomization](https://github.com/acidbubbles/vam-timeline/wiki/Randomization)
-- [Sync](https://github.com/acidbubbles/vam-timeline/wiki/Sync)
+- [Syncing](https://github.com/acidbubbles/vam-timeline/wiki/Syncing)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets)
 - [Multiple atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-atoms)
 - [Parenting](https://github.com/acidbubbles/vam-timeline/wiki/Parenting)

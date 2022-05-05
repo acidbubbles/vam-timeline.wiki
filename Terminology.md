@@ -1,5 +1,6 @@
 - **Animation**: A series of keyframes and curves for a given list of targets such as controls and morphs. Also called a "clip".
 - **Blending**: The effect of moving smoothly from one animation to another.
+- **Clip**: Another word for Animation
 - **Controller**: Either the "Controller" plugin, or a "Free Controller V3" (the built-in Virt-A-Mate node used to pose atoms).
 - **Curve**: Interpolated values between keyframes. This is what makes animations smooth with very few keyframes.
 - **Dope sheet**: A view of all animated targets and their keyframes.
@@ -10,6 +11,7 @@
 - **Motion capture**: The ability to create an animations by capturing your physical motion in real-time, either using VR controllers or your mouse. Also known as "mocap".
 - **Node**: Sometimes used to refert to "Free Controller V3", more specifically to the green/red boxes you can selected and move around.
 - **Scrubber**: The component used to move the current time in the animation.
+- **Segment**: Independent set of animations with their own layers
 - **Sequence**: Running an animation after another.
 - **Target**: Something that is animated, such as a controller, a storable float param, or a set of triggers.
 - **Time**: Usually refers to the time within an animation. For example, if mid way in a 2 seconds animation, the "time" will be 1 second. Time can refer to "Game time" (which may slow down when the CPU is unable to run all physics updates fast enough) or real time.

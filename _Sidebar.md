@@ -16,7 +16,7 @@ Concepts
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations)
 - [Segments](https://github.com/acidbubbles/vam-timeline/wiki/Segments)
 - [Layers](https://github.com/acidbubbles/vam-timeline/wiki/Layers)
-- [Blending-and-Sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Sequencing)
+- [Blending and Sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Blending-and-Sequencing)
 - [Randomization](https://github.com/acidbubbles/vam-timeline/wiki/Randomization)
 - [Sync](https://github.com/acidbubbles/vam-timeline/wiki/Sync)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets)

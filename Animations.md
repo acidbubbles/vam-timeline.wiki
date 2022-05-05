@@ -1,7 +1,5 @@
 ## Animations
 
-You can create more than one animation per atom. Each animation will have it's own name and length, for example, "Walking" and "Running". An animation can control a specific list of controllers (e.g. hands, head) and params (e.g. morph, light intensity). Things that are animated are called "targets".
+Animations are the core of Timeline. They are fixed-length series of keyframes and curves for [targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets) such as controls, triggers, morphs and storable float params.
 
-## Same-name Animations
-
-You can create animations on multiple layers and multiple atoms that share the same name; those animations will always play and scrub together.
+Animation names are important; this drives [syncing](https://github.com/acidbubbles/vam-timeline/wiki/Syncing) across [layers](https://github.com/acidbubbles/vam-timeline/wiki/Layers) and [atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-atoms) and triggers will use the animation names to do [sequencing].

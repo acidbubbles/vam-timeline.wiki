@@ -1,6 +1,6 @@
 There aren't many references to Timeline specifically that are up to date.
 
-# Obsolete Timeline versions)
+# Obsolete Timeline versions
 
 The concepts are still good but the interface changed quite a lot!
 

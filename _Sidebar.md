@@ -10,6 +10,10 @@
 
 [External references](https://github.com/acidbubbles/vam-timeline/wiki/External-references)
 
+Guides
+
+- [Multistage animations with segments and poses](https://github.com/acidbubbles/vam-timeline/wiki/Multistage-animations-with-segments-and-poses)
+
 Concepts
 
 - [Terminology](https://github.com/acidbubbles/vam-timeline/wiki/Terminology)

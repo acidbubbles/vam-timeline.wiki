@@ -134,6 +134,8 @@ Make sure the pose has Sarah facing Tom, her hand on his chest, and the face tow
 
 # Animating a segment
 
+Now let's see how we can create some animations within a segment. We'll modify the Surprise segment and do a few things:
+
 - Add controls
 - Extract to layer
 - Add variations (randomize)

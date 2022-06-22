@@ -2,7 +2,7 @@
 
 This screen allows you to create a shared segment.
 
-Accessible from the [add animations screen](https://github.com/acidbubbles/vam-timeline/wiki/Add-segment-screen).
+Accessible from the [add segment screen](https://github.com/acidbubbles/vam-timeline/wiki/Add-segment-screen).
 
 From here you can add new animations and layers. You can also copy, split and merge animations.
 

@@ -10,7 +10,9 @@ You can [add targets](https://github.com/acidbubbles/vam-timeline/wiki/Add-remov
 
 ## Trigger targets
 
-You can create multiple trigger tracks. Each track will invoke the start, transition, and end triggers based on that track's keyframe. Learn more about them in the [targets page](https://github.com/acidbubbles/vam-timeline/wiki/Targets#triggers)
+You can create multiple trigger tracks. Each track will invoke the start, transition, and end triggers based on that track's keyframe. Learn more about them in the [targets page](https://github.com/acidbubbles/vam-timeline/wiki/Targets#triggers).
+
+You can expand the target to rename the track, and to active the "live" option. Live allows you to sync up audio, and play triggers while you scrub even when the animation is not playing.
 
 ## Controller targets
 

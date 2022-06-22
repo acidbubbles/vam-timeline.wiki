@@ -14,8 +14,8 @@ Concepts
 
 - [Terminology](https://github.com/acidbubbles/vam-timeline/wiki/Terminology)
 - [Animations](https://github.com/acidbubbles/vam-timeline/wiki/Animations)
-- [Segments](https://github.com/acidbubbles/vam-timeline/wiki/Segments)
 - [Layers](https://github.com/acidbubbles/vam-timeline/wiki/Layers)
+- [Segments](https://github.com/acidbubbles/vam-timeline/wiki/Segments)
 - [Blending and Sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Blending-and-Sequencing)
 - [Syncing](https://github.com/acidbubbles/vam-timeline/wiki/Syncing)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets)

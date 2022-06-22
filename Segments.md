@@ -1,6 +1,6 @@
 ## Segments
 
-A segment is a group of animations and layers that is independent of other segments. You can see segments like a scene within Timeline.
+A segment is a group of animations and layers that is exclusive and independent of other segments. You can see segments like a scene within Timeline.
 
 When you need to create animations that do _not_ share the same [layers](https://github.com/acidbubbles/vam-timeline/wiki/Layers), you can create Segments. A segment is an independent set of animation and layers.
 

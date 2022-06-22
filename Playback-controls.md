@@ -62,6 +62,8 @@ You can right-click on a target controller to select it in VaM.
 
 This will show the x, y and z curves for controllers, or the value for float params. It is helpful to see what the resulting curve looks like. Right now, this is only a viewer and no modifications can be done in this component. Rotation is not displayed.
 
+![Curves mode](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-curves.png)
+
 ## Actions
 
 - <kbd>Del</kbd> deletes all keyframes at the current time for the selected targets.

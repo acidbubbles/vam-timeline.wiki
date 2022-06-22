@@ -51,7 +51,7 @@ Tabs - Animations
   - [Add animation](https://github.com/acidbubbles/vam-timeline/wiki/Add-animation-screen)
   - [Add layer](https://github.com/acidbubbles/vam-timeline/wiki/Add-layer-screen)
   - [Add segment](https://github.com/acidbubbles/vam-timeline/wiki/Add-segment-screen)
-- [Add shared segment](https://github.com/acidbubbles/vam-timeline/wiki/Add-shared-segment-screen)
+  - [Add shared segment](https://github.com/acidbubbles/vam-timeline/wiki/Add-shared-segment-screen)
 - [Manage animations list](https://github.com/acidbubbles/vam-timeline/wiki/Manage-animations-screen)
 
 Tabs - Targets

@@ -27,7 +27,6 @@ Concepts
 - [External triggers](https://github.com/acidbubbles/vam-timeline/wiki/External-triggers)
 - [In-game UI](https://github.com/acidbubbles/vam-timeline/wiki/In-game-UI)
 - [Shortcuts](https://github.com/acidbubbles/vam-timeline/wiki/Shortcuts)
-- [Animating the camera](https://github.com/acidbubbles/vam-timeline/wiki/Animating-the-camera)
 
 Left panel
 
@@ -74,6 +73,7 @@ Tips
 - [Subtitles](https://github.com/acidbubbles/vam-timeline/wiki/Subtitles)
 - [Performance](https://github.com/acidbubbles/vam-timeline/wiki/Performance)
 - [Known Issues](https://github.com/acidbubbles/vam-timeline/wiki/Known-Issues)
+- [Animating the camera](https://github.com/acidbubbles/vam-timeline/wiki/Animating-the-camera)
 
 Guides
 

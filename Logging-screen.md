@@ -6,10 +6,11 @@ This screen allows you to enable detailed logging, for complex scenes with trigg
 
 # Logging inclusions
 
-- General: High level events, such as when Timeline starts playing.
-- Triggers: When a trigger has been triggered.
-- Sequencing: When an animation has been started by sequencing.
-- Peer syncing: What atoms "publish" to other atoms, and what they "receive" from other atoms.
+- `General`: High level events, such as when Timeline starts or stops playing animations.
+- `Triggers (Received)`: When a trigger has been triggered on the atom.
+- `Triggers (Invoked)`: When a trigger track triggered a trigger.
+- `Sequencing`: When an animation has been started by sequencing.
+- `Peer syncing`: What atoms "publish" to other atoms, and what they "receive" from other atoms. This can help see what atom triggered which animations on other atoms.
 
 # Logging options
 

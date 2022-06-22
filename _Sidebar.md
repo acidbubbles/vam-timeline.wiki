@@ -42,11 +42,16 @@ Tabs
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen)
 - [Edit](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen)
 - [Sequence](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen)
+- [Pose](https://github.com/acidbubbles/vam-timeline/wiki/Pose-screen)
 - [More...](https://github.com/acidbubbles/vam-timeline/wiki/More-screen)
 
 Tabs - Animations
 
-- [Add animations/layers](https://github.com/acidbubbles/vam-timeline/wiki/Add-animations-screen)
+- [Add animations](https://github.com/acidbubbles/vam-timeline/wiki/Add-animations-screen)
+- [Add animation](https://github.com/acidbubbles/vam-timeline/wiki/Add-animation-screen)
+- [Add layer](https://github.com/acidbubbles/vam-timeline/wiki/Add-layer-screen)
+- [Add segment](https://github.com/acidbubbles/vam-timeline/wiki/Add-segment-screen)
+- [Add shared segment](https://github.com/acidbubbles/vam-timeline/wiki/Add-shared-segment-screen)
 - [Manage animations list](https://github.com/acidbubbles/vam-timeline/wiki/Manage-animations-screen)
 
 Tabs - Targets

@@ -4,48 +4,49 @@ This screen allows you to create a new segment.
 
 Accessible from the [add animations screen](https://github.com/acidbubbles/vam-timeline/wiki/Add-animations-screen).
 
-From here you can add new animations and layers. You can also copy, split and merge animations.
+# Create segment
 
-# Add animations
+## New animation name
 
-## Create new
+The name of the default animation to create on the new segment.
 
-This will create a empty animation. The first keyframe will use the current target values (regardless of the keyframes, so you can choose any time between keyframes).
+## New layer name
 
-## Create new (carry settings)
+The name of the layer to create on the new segment.
 
-Same as Create new, except most settings (loop, length, speed, etc) will be carried over to the animation copy.
+## New segment name
 
-## Create copy
+The name of the segment to create.
 
-Copies every keyframes and all settings of the current animation to a new one.
+## Add at position
 
-## Split at scrubber position
+Where to create the segment animations, relative to other segments.
 
-Will crop the current animation between 0 seconds and the current time, and create another animation containing the keyframes from the current time to the last frame. If there is no keyframe at the scrubber position, a new keyframe will be created from the curves value at this point.
+## Options
 
-## Merge with next animation
+- `Create in other atoms`: Whether to create the animation on other atoms. Note that some options, keyframes and position will not be synchronized.
+- `Stay in this screen`: Will not exit the create animation screen, allowing you to create multiple animations quickly.
 
-Adds all keyframes from the next animation after the current animation's keyframes.
+## Create new segment
 
-## Create Transition
+Will create the segment, layer and animation using the previous options.
 
-This will create a new animation to transition between the current one and the one configured in the Next Animation configured in the [edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen). For this option to be enabled, you must have a next animation configured.
+# Advanced
 
-## Add options
+## Create copy of segment
 
-Those options will affect any animations created using the previous buttons.
+Will copy all animations and layers of the current segment into the new segment.
 
-- New animation name: You can select what the new animation name should be. By default, it will automatically select a unique new name from the current animation name by incrementing the number at the end of the animation name.
-- Add at position: Where the new animation should be added.
-- Auto-create in other atoms: If other atoms do not have the animation name already, it will be created in all other atoms.
+## Convert anim to segment
 
-# Add layers
+Will create a new segment containing the current animation.
 
-## Create new layer
+## Create transition segment
 
-This will create a new empty animation in a new layer.
+Will create a new segment containing all targets of all layers of the current segment. Typically used to make transitions.
 
-## Split selection to new layer
+# More
 
-This will create a new layer, and split all animations of the current layer, moving the selected targets to the new animations.
+## Create shared segment
+
+If you need to have animations that can run independently of the currently playing segment, you can use [shared segments](https://github.com/acidbubbles/vam-timeline/wiki/Add-shared-segment-screen).

@@ -1,5 +1,7 @@
 ![Edit screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-edit.png)
 
+![Edit screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-edit-2.png)
+
 You can configure each animation here.
 
 # Name

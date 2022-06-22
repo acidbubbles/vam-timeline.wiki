@@ -2,7 +2,7 @@
 
 This screen allows you to quickly see what is playing, and switch animations on layers easily.
 
-Press play on any animation to start blending, same as if it was triggered. 
+Press play on any segment or animation to start blending, same as if it was triggered.
 
 Press stop to stop the animation without blending.
 

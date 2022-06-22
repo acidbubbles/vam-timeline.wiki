@@ -6,9 +6,13 @@ You can configure each animation here.
 
 # Name
 
+## Segment Name
+
+The name of the segment. This will rename the segment for all animations on that segment. Learn more in the [segments page](https://github.com/acidbubbles/vam-timeline/wiki/Segments). If you don't see this option, it means the animation was created in Timeline v5 or earlier.
+
 ## Layer Name
 
-The name of this animation's layer. This will rename the layer for all animations sharing that layer. Learn more in the [layers page](https://github.com/acidbubbles/vam-timeline/wiki/Layers%2C-groups-and-animation-sets).
+The name of this animation's layer. This will rename the layer for all animations sharing that layer. Learn more in the [layers page](https://github.com/acidbubbles/vam-timeline/wiki/Layers).
 
 ## Animation Name
 
@@ -42,30 +46,15 @@ This allows resizing the current animation:
 
 Select a new length (in seconds), and press Apply to make the change. The slider will snap to the [Snap](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen#snap) setting.
 
-# Pose
-
-See the [pose page](https://github.com/acidbubbles/vam-timeline/wiki/Pose) to learn how Timeline allows saving and loading poses, and how to use it in your animations.
-
-- `Save pose`: Overwrites the current pose with the current one.
-- `Pose: Include Root`: Whether the `control` node should be saved in the pose.
-- `Pose: Include Bones & Controls`: Whether the controllers (head, feet, etc) state should be saved; this includes whether nodes are on or off, parented, their position etc (including for off nodes).
-- `Pose: Include Pose Morphs`: Whether to include morphs in the pose (non-default morphs only will be saved).
-- `Pose: Use Merge Load`: Whether to keep current morphs; this can be surprising if you have morphs set to their default value, since it will not restore the morph in that case. Setting this to true will reset all pose morphs.
-- `Apply saved pose`: Applies to currently saved pose to the model (will not create keyframes).
-- `Clear saved pose`: Deletes the pose.
-- `Copy current pose`: Copies the current pose to the clipboard of the atom, so you can paste it in another animation; does not allow copy-pasting across atoms.
-- `Paste current pose`: Pastes the pose currently in the clipboard, but does not apply it immediately.
-- `Apply pose on transition`: Whether the pose should be applied when this Timeline animation is played. If on, this overrides blending (sets blending to zero).
-
 # Advanced
 
 ## Weight
 
-Specifies how strongly will this animation affect their targets. A 0.5 weight means Timeline will move the controller or float params 50% of the way every update.
+Specifies how strongly will this animation affect their targets. A 0.5 weight means Timeline will move the controller or float params 50% of the way every update. Global weight is general to all Timeline animations, This weight only affect the current animation.
 
 ## Audio link
 
-Drives time from the audio clip. Takes precedence over time mode and speed. If the audio clip is not playing, the animation will not play either.
+Drives time from the audio clip. Takes precedence over time mode and speed. If the audio clip is not playing, the animation will not play either. [Learn more](https://github.com/acidbubbles/vam-timeline/wiki/Audio).
 
 ## Ensure Quaternion Continuity
 
@@ -73,6 +62,6 @@ Quaternions represent an "application of a rotation", not a "value of rotation",
 
 Because of the unpredictable nature of sequencing, it is still possible during blending that quaternion continuity will not be respected, resulting in small anomalies at the end of the blending.
 
-## Linked Animation Pattern
+## Animation Pattern Link
 
 The linked animation pattern will stop/play/scrub along with this animation. This can be used to trigger things like audio clips. Now that triggers are supported, this has not much use except or legacy support purposes.

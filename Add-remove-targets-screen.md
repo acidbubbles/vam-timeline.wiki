@@ -1,6 +1,6 @@
 ![More screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets-add.png)
 
-![More screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets-add-2.png)
+![More screen (continued)](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-targets-add-2.png)
 
 Accessible from the [targets screen](https://github.com/acidbubbles/vam-timeline/wiki/Targets-screen).
 

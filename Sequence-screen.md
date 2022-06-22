@@ -1,4 +1,6 @@
-![Lock screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-sequence.png)
+![Sequence screen](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-sequence.png)
+
+![Sequence screen (continued)](https://acidbubbles.github.io/vam-timeline/screenshots/timeline-sequence-2.png)
 
 This determines how the animations will sequence and blend.
 

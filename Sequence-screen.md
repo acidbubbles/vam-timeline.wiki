@@ -18,9 +18,19 @@ When loading the scene, if enabled, the animation will start playing immediately
 
 The time it will take when playing this animation to transition from the current one. Ignored when using a [pose](https://github.com/acidbubbles/vam-timeline/wiki/Pose).
 
-## Preserve loops
+## Time offset
+
+Adds delays or advance to the animation. This can be used to adjust how animations on multiple layers are aligned. Typically this option is only useful when running animations using multiple layers.
+
+## Loop
+
+See [Loop](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen#loop).
+
+## Preserve loops / length
 
 When playing an animation using a trigger or automatic sequencing, loops will only play when the previous loop has completed. That that when loop 1 reaches the keyframe 0, loop 2 will start, ensuring they will loop in sync.
+
+For non-looping animations, this will wait when animations are triggered for the end of the current animation, minus the blend duration.
 
 ## Prevent trigger interruptions
 
@@ -31,6 +41,8 @@ When checked, using the "Play ANIM" trigger will be ignored while this animation
 ## Play next
 
 After the current animation is complete, which animation in the current to play next. If animations contain the character `/`, you'll be able to select random animations within groups starting with the same prefix.
+
+You can also select a segment, which will play the first animation on all layers of the target segment, and exit all animations of the current segment. Note that the blend time of all animations will be the blend time of the first animation of the first layer of the target segment.
 
 ## Play next in (seconds)
 
@@ -56,10 +68,6 @@ If a value is set, this animation will be part of this animation set. Whenever a
 
 Sometimes you may want to create non-looping animations to transition between two loops. This usually requires keeping the first frame synchronized with the last frame of the previous animation, and the last frame synchronized with the first frame of the next animation. When this option is enabled, these frames will always be synchronized automatically, so you only have to create the intermediate keyframes. This option is usually enabled automatically using the [add animations/layers screen](https://github.com/acidbubbles/vam-timeline/wiki/Add-animations-screen).
 
-## Loop
-
-See [Loop](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen#loop).
-
 ## Sync first frame with previous
 
 The first keyframe will always be overridden by the first animation that has it's "Play next" set to this animation.
@@ -79,9 +87,3 @@ How much time should be added after the fade out and before the fade in; this ti
 ## Overlays (global)
 
 Which atom with [VAMOverlays](https://hub.virtamate.com/resources/vamoverlays.2438/) should be used to run [transitions](https://github.com/acidbubbles/vam-timeline/wiki/Transitions).
-
-# Links
-
-## Linked Animation Pattern
-
-The linked animation pattern will stop/play/scrub along with this animation. This can be used to trigger things like audio clips. Now that triggers are supported, this has not much use except or legacy support purposes.

@@ -2,48 +2,20 @@
 
 Accessible from the [animations screen](https://github.com/acidbubbles/vam-timeline/wiki/Animations-screen).
 
-From here you can add new animations and layers. You can also copy, split and merge animations.
+From here you can add new animations, layers or segments.
 
-# Add animations
+## Add animation
 
-## Create new
+Create new animations on the current layer. [Read more](https://github.com/acidbubbles/vam-timeline/wiki/Add-animation-screen)
 
-This will create a empty animation. The first keyframe will use the current target values (regardless of the keyframes, so you can choose any time between keyframes).
+## Add layer
 
-## Create new (carry settings)
+Create new layers in the current segment. [Read more](https://github.com/acidbubbles/vam-timeline/wiki/Add-layer-screen)
 
-Same as Create new, except most settings (loop, length, speed, etc) will be carried over to the animation copy.
+## Add segment
 
-## Create copy
+Create new segments. [Read more](https://github.com/acidbubbles/vam-timeline/wiki/Add-segment-screen)
 
-Copies every keyframes and all settings of the current animation to a new one.
+## Use segments
 
-## Split at scrubber position
-
-Will crop the current animation between 0 seconds and the current time, and create another animation containing the keyframes from the current time to the last frame. If there is no keyframe at the scrubber position, a new keyframe will be created from the curves value at this point.
-
-## Merge with next animation
-
-Adds all keyframes from the next animation after the current animation's keyframes.
-
-## Create Transition
-
-This will create a new animation to transition between the current one and the one configured in the Next Animation configured in the [edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen). For this option to be enabled, you must have a next animation configured.
-
-## Add options
-
-Those options will affect any animations created using the previous buttons.
-
-- New animation name: You can select what the new animation name should be. By default, it will automatically select a unique new name from the current animation name by incrementing the number at the end of the animation name.
-- Add at position: Where the new animation should be added.
-- Auto-create in other atoms: If other atoms do not have the animation name already, it will be created in all other atoms.
-
-# Add layers
-
-## Create new layer
-
-This will create a new empty animation in a new layer.
-
-## Split selection to new layer
-
-This will create a new layer, and split all animations of the current layer, moving the selected targets to the new animations.
+Animations created in Timeline versions prior to 6.0 will use the legacy behavior; this button will show up in this case, which will allow you to migrate the animations to segments. There will be a few behavior changes, for example, playing an animation will play all animations of that segment.

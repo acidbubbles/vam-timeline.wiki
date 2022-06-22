@@ -1,4 +1,6 @@
-When playing an animation, any atoms sharing the same animation name will play and stop in sync. For example, if atom 1 has animations "Anim A" and "Anim B", and atom 2 has animations "Anim B and Anim C", then playing "Anim B" on any of the atoms will play, scrub and stop on both atoms.
+When playing an animation, any atoms sharing the same [animation](https://github.com/acidbubbles/vam-timeline/wiki/Animations) name and [segment](https://github.com/acidbubbles/vam-timeline/wiki/Segments) name will play and stop in sync. For example, if atom 1 has animations "Anim A" and "Anim B", and atom 2 has animations "Anim B and Anim C", then playing "Anim B" on any of the atoms will play, scrub and stop on both atoms.
+
+Keep in mind that when any animation of a segment plays, all animations of that segment will start, including on other atoms, even if they don't share the same animation name.
 
 If an animation with an animation set is played, other atoms will also switch to that [animation set](https://github.com/acidbubbles/vam-timeline/wiki/Layers%2C-groups-and-animation-sets#animation-sets) if available.
 

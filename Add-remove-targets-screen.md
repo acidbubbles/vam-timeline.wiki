@@ -14,6 +14,10 @@ Each target will be added to _all animations of the [layer](https://github.com/a
 
 Adds a new triggers track. The only reason you need more than one is if you want to call "end triggers" or use transition triggers in the middle of an animation.
 
+## Add audio track
+
+Adds a new "live" trigger track.
+
 # Controllers
 
 ## Add controller

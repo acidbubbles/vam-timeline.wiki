@@ -1,4 +1,4 @@
-You can use the built-in pose feature in the [edit screen](https://github.com/acidbubbles/vam-timeline/wiki/Edit-screen) to load a pose when switching to an animation.
+You can use the built-in pose feature in the [pose screen](https://github.com/acidbubbles/vam-timeline/wiki/Pose-screen) to load a pose when switching to an animation.
 
 This can serve two purposes:
 

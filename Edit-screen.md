@@ -63,6 +63,10 @@ See the [pose page](https://github.com/acidbubbles/vam-timeline/wiki/Pose) to le
 
 Specifies how strongly will this animation affect their targets. A 0.5 weight means Timeline will move the controller or float params 50% of the way every update.
 
+## Audio link
+
+Drives time from the audio clip. Takes precedence over time mode and speed. If the audio clip is not playing, the animation will not play either.
+
 ## Ensure Quaternion Continuity
 
 Quaternions represent an "application of a rotation", not a "value of rotation", which is a good thing usually but can give surprising results when animating. This is usually on. The only case when this should be off is if you have an "insolvable quaternion alignment issue" and the animation actually looks okay without it.

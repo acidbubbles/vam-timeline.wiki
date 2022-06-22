@@ -18,6 +18,7 @@ Concepts
 - [Segments](https://github.com/acidbubbles/vam-timeline/wiki/Segments)
 - [Blending and Sequencing](https://github.com/acidbubbles/vam-timeline/wiki/Blending-and-Sequencing)
 - [Syncing](https://github.com/acidbubbles/vam-timeline/wiki/Syncing)
+- [Audio](https://github.com/acidbubbles/vam-timeline/wiki/Audio)
 - [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets)
 - [Multiple atoms](https://github.com/acidbubbles/vam-timeline/wiki/Multiple-atoms)
 - [Parenting](https://github.com/acidbubbles/vam-timeline/wiki/Parenting)

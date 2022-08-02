@@ -16,7 +16,7 @@ Whether to play in Real Time (Clock time) or Game Time (Unity). The latter will 
 
 Will apply [parent relationships](https://github.com/acidbubbles/vam-timeline/wiki/Parenting) when Timeline is not playing.
 
-## Ignore blen speed
+## Ignore blend speed
 
 By default, if an animation is already blending (e.g. 50% of a 4-second blend in) and it has to blend out, it will blend out at the same speed (in in 2 seconds instead of 4 in this case). This results in predictable blend speeds. If however, you need blend to always happen in the specified time (so in 4 seconds in this case, therefore at half the speed) you can toggle this on.
 
@@ -28,7 +28,10 @@ When this is off, this atom will not publish or receive events from other atoms,
 
 This controls how the scrubber snaps. If you want the scrubber to snap to every second, you set Snap to `1.000`.
 
-## Auto Keyframe All Controllers
+## Keyframe all controllers at once
 
 When enabled, creating a new keyframe will automatically keyframes all other controllers. This can be useful if you are working on a "series of poses".
 
+## Show selected controllers path
+
+Whether to show the path of selected controllers when on the [Targets](https://github.com/acidbubbles/vam-timeline/wiki/Targets) tab, while targets are selected in the dope sheet.

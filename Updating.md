@@ -2,6 +2,12 @@ When a new version of Timeline is released, here's how to update it.
 
 I suggest you create a backup of your scene. While I do my best to avoid breaking changes, I _can_ screw up!
 
+# Where to download
+
+https://hub.virtamate.com/resources/timeline.94/history
+
+# How to upgrade
+
 ## Method 1: Few Timeline instances, no need to restart VaM
 
 1. If your scene is currently opened, save your scene, and re-open it (otherwise you'll lose all changes since the last time you _opened_ it)

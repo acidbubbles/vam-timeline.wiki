@@ -63,6 +63,7 @@ Tabs - More
 - [Reduce](https://github.com/acidbubbles/vam-timeline/wiki/Reduce-screen)
 - [Bulk](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-screen)
 - [Advanced keyframe tools](https://github.com/acidbubbles/vam-timeline/wiki/Advanced-keyframe-tools-screen)
+- [Grouping](https://github.com/acidbubbles/vam-timeline/wiki/Grouping-screen)
 - [Diagnostics](https://github.com/acidbubbles/vam-timeline/wiki/Diagnostics-screen)
 - [Options](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen)
 - [Logging](https://github.com/acidbubbles/vam-timeline/wiki/Logging-screen)

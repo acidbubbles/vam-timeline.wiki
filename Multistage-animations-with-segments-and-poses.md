@@ -1,3 +1,5 @@
+> THIS GUIDE IS UNFINISHED
+
 This guides explains how to create animations that have multiple stages. I find this is a good technique when you need separate animations, each with their own pose. This guide will suggest best practices, but feel free to adapt to your own needs and preferences.
 
 The result will be similar to scenes like [Succubus' Pet](https://hub.virtamate.com/resources/succubus-pet-female-pov-futa-facial-peeing.19478/) or [The Boss](https://hub.virtamate.com/resources/the-boss-female-pov-futa.9911/).
@@ -29,7 +31,7 @@ Add a male atom, name it Tom, and move it away. Add a female atom and name it Sa
 
 ### Adding VAMOverlays
 
-We'll add VAMOverlays right away; add an Empty atom, rename it to Overlays. Load VAMOverlay's asset, select it in the asset drop down. Now add the VAMOverlays plugin. We're good to go!
+We'll add VAMOverlays right away; add an Empty atom, rename it to Overlays so it's easy to find later. Add VAMOverlay's plugin on it. We're good to go!
 
 ### Adding Timeline
 

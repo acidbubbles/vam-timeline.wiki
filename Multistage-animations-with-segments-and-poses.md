@@ -39,7 +39,7 @@ We'll make Tom the "master". What that means is that when Tom animation changes,
 
 ### Adding VAMOverlays
 
-We'll add VAMOverlays right away; add an Empty atom, rename it to Overlays so it's easy to find later. Add the plugin `VAMOverlays.cslist` from `hazmhox.vamoverlays` on it. We're good to go! I suggest lowering the fade in and fade out time to something short, e.g. 1 second should be enough.
+We'll add VAMOverlays right away; add an Empty atom, rename it to Overlays so it's easy to find later. Add the plugin `VAMOverlays.cslist` from `hazmhox.vamoverlays` on it. We're good to go! I suggest lowering the fade in and fade out time to something short; 1 second should be enough. If you set a time that's longer than the time of the animation before it transitions to another, it will instantly black out instead of fading.
 
 Also in Tom's Timeline, at the bottom of the Sequence tab, you'll find the VAMOverlays section. Select Overlays in the drop-down, and toggle "Fade on transition". This will automatically trigger fade out and fade it with the correct timing.
 

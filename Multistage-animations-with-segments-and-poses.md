@@ -29,10 +29,6 @@ We'll add what we need in our scene first.
 
 Add a male atom, name it Tom, and move it away. Add a female atom and name it Sarah. If you don't know how to do that, refer to [VaM's wiki](https://hub.virtamate.com/wiki/person_atom_basics/).
 
-### Adding VAMOverlays
-
-We'll add VAMOverlays right away; add an Empty atom, rename it to Overlays so it's easy to find later. Add VAMOverlay's plugin on it. We're good to go!
-
 ### Adding Timeline
 
 Add Timeline to both Tom and Sarah's Plugin tab.
@@ -41,11 +37,15 @@ In the Edit tab for both atoms, change the segment name to Intro.
 
 We'll make Tom the "master". What that means is that when Tom animation changes, it will also change Sarah's. This is much simpler than trying to keep transitions in sync, especially if we use randomization. Go to Tom's Timeline UI, in the Sequence tab, and toggle Master on.
 
-Also in Tom's Timeline, at the bottom of the Sequence tab, you'll find the VAMOverlays section. Select Overlays in the drop down, and toggle "Fade on transition". This will automatically trigger fade out and fade it with the correct timing.
+### Adding VAMOverlays
+
+We'll add VAMOverlays right away; add an Empty atom, rename it to Overlays so it's easy to find later. Add the plugin `VAMOverlays.cslist` from `hazmhox.vamoverlays` on it. We're good to go! I suggest lowering the fade in and fade out time to something short, e.g. 1 second should be enough.
+
+Also in Tom's Timeline, at the bottom of the Sequence tab, you'll find the VAMOverlays section. Select Overlays in the drop-down, and toggle "Fade on transition". This will automatically trigger fade out and fade it with the correct timing.
 
 ### Adding Embody
 
-We will also add Embody. Go to Tom's Plugins tab, and add Embody. In the Presets, select Passenger. This will force the point of view to Tom's during the animation.
+We will also add Embody. Go to Tom's Plugins tab, and add Embody. In the Presets, select Passenger. This will use Tom's point of view of during the animation.
 
 ### Adding a Play button
 
@@ -69,11 +69,13 @@ To begin, we will create a draft of how the animation will play out. This will h
 
 ### Saving the pose
 
-You can now position Tom and Sarah the way you want them; Tom facing Sarah, and Sarah looking away. Once you're happy with the pose, you can save it to Timeline. Go to both atom's Timeline UI, in the Pose tab, and select Save pose.
+You can now position Tom and Sarah the way you want them; Tom facing Sarah, and Sarah looking away. Once you're happy with the pose, you can save it to Timeline. Go to both atom's Timeline UI, in the Pose tab, and select `Use current pose`.
+
+Toggle `Apply pose on transition`, this will make the pose change during transitions.
 
 ### Adding a segment
 
-Let's add a second segment right away. Go to Tom's Timeline UI, and select the "+" next to Animations on the top left. Select Create segment, and toggle on the Copy settings option; this will carry things over to the new animations. Name the segment Surprise, and click Create. Do the same on Sarah's Timeline. Move them into the desired pose, facing each other, and in both atom's Pose tab, click on Save pose.
+Let's add a second segment right away. Go to Tom's Timeline UI, and select the "+" next to Animations on the top left. Select Create segment, and toggle on the Copy settings option; this will carry things over to the new animations. Name the segment Surprise, and click Create. Do the same on Sarah's Timeline. Move them into the desired pose, facing each other, and in both atom's Pose tab, click on `Use current pose` and toggle `Apply pose on transition` again.
 
 If you switch from one segment to another, you should see both atoms moving into position right away. Both segments should have one animation called Main.
 
@@ -82,6 +84,10 @@ If you switch from one segment to another, you should see both atoms moving into
 We now need to transition from the first to the second segment. Select Tom, select the Intro segment, and go to the Sequence tab. In the Play next field, select Segment: Surprise, and in the Play next in slider, enter 5. This means that after playing the Intro animation for 5 seconds, the Surprise segment will play. And because we configured VAMOverlays, we'll have a nice fade to black too.
 
 You can try it now, click on your UIButton!
+
+### Fade
+
+To enable fading, toggle the `Fade on transitions` toggle in the Sequence tab for the Surprise/Anim 1 animation. When the animation transitions from the first to the second segment, you'll see a nice transition!
 
 ### Subtitles
 

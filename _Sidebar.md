@@ -58,9 +58,11 @@ Tabs - Targets
 Tabs - More
 
 - [Import/export](https://github.com/acidbubbles/vam-timeline/wiki/Import-export-screen)
+  - [Import assign](https://github.com/acidbubbles/vam-timeline/wiki/Import-Assign-screen)
 - [Scene animation import](https://github.com/acidbubbles/vam-timeline/wiki/Mocap-screen)
 - [Record](https://github.com/acidbubbles/vam-timeline/wiki/Record-screen)
 - [Reduce](https://github.com/acidbubbles/vam-timeline/wiki/Reduce-screen)
+- [Smooth](https://github.com/acidbubbles/vam-timeline/wiki/Smooth-screen)
 - [Bulk](https://github.com/acidbubbles/vam-timeline/wiki/Bulk-screen)
 - [Advanced keyframe tools](https://github.com/acidbubbles/vam-timeline/wiki/Advanced-keyframe-tools-screen)
 - [Grouping](https://github.com/acidbubbles/vam-timeline/wiki/Grouping-screen)

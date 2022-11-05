@@ -19,7 +19,8 @@ Where the new animation should be added.
 - `Copy settings`: Uses the current animations duration and options from the `Edit` screen.
 - `Copy keyframes`: Creates a complete copy of the current animation.
 - `Create on all layers`: Create the animation on every layer of the current segment.
-- `Create in other atoms`: Whether to create the animation on other atoms. Note that some options, keyframes and position will not be synchronized.
+- `Sequence current to new`: Sets the [next animation to play](https://github.com/acidbubbles/vam-timeline/wiki/Sequence-screen#play-next) in the current animation to the newly created animation.
+- `Create in other atoms`: Whether to create the animation on other atoms. Animation position, copy settings, copy keyframes and create on all layers will also be synchronized on other atoms. Only atoms with the same segment name will receive the new animation.
 - `Stay in this screen`: Will not exit the create animation screen, allowing you to create multiple animations quickly.
 
 ## Create animation

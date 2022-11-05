@@ -69,6 +69,7 @@ Tabs - More
 - [Diagnostics](https://github.com/acidbubbles/vam-timeline/wiki/Diagnostics-screen)
 - [Options](https://github.com/acidbubbles/vam-timeline/wiki/Options-screen)
 - [Logging](https://github.com/acidbubbles/vam-timeline/wiki/Logging-screen)
+- [Defaults](https://github.com/acidbubbles/vam-timeline/wiki/Defaults-screen)
 - [Help](https://github.com/acidbubbles/vam-timeline/wiki/Help-screen)
 
 Tips

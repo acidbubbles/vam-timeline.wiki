@@ -14,7 +14,8 @@ This screen allows you to enable detailed logging, for complex scenes with trigg
 
 # Logging options
 
-- Clear on play: Clears the message log when Timeline starts playing.
+- `Clear on play`: Clears the message log when Timeline starts playing.
+- `Show what's playing in help text`: Will show the animation name when the currently playing animation changes. This option will not (and should not) be synchronized on multiple atoms, since only one can be shown at once. If multiple layers are playing, the last one to change will be displayed at any given time.
 
 # Sync to other atoms
 

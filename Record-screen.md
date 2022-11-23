@@ -36,4 +36,4 @@ This will make the specific control move along with your camera's raycast point.
 
 ## Start recording
 
-After the record delay timer, recording will start for the selected controls and float params. Any keyframes on those targets will be deleted.
+After the record delay timer, recording will start for the selected controls and float params at the current scrubber time. Any keyframes after the current time on those targets will be deleted.

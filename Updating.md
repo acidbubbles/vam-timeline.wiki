@@ -14,6 +14,8 @@ https://hub.virtamate.com/resources/timeline.94/history
 2. Under every atom containing Timeline, use Select file and select the new version
 3. Once every atom has been updated, check that everything still works. You can save your scene, it's now referencing the latest version!
 
+NOTE: If when you load the new Timeline version, it shows up as empty, this means the Timeline plugin has changed order since it was created (e.g. you deleted plugins before Timeline on the atom). This technique won't work so you'll have to use method 2.
+
 ## Method 2: Many Timeline instances, must restart VaM
 
 You can exit vam, delete the old version's var file. When you re-open your scene, VaM will automatically point to the latest Timeline version available.
